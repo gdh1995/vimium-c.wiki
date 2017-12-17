@@ -9,3 +9,5 @@ This extension takes over the browser's new tab page, and do some tricks to ensu
 6. paste the URL into the input area of "New tab URL", and save changes.
 
 Then, the two extensions should coexist happily.
+
+![steps-demo](Use-another-extension-as-the-New-Tab.jpg)
