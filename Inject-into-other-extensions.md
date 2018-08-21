@@ -1,13 +1,13 @@
 (This page is only for advanced users)
 
-Vimium++ is carefully designed and provides a convenient injector to run onto pages of other extensions,
-as soon as one extension declares itself has Vimium++ supports.
+Vimium C is carefully designed and provides a convenient injector to run onto pages of other extensions,
+as soon as one extension declares itself has Vimium C supports.
 
 So here's a tutorial about how to create such an extension
 (e.g. the official [PDF Viewer](https://chrome.google.com/webstore/detail/pdf-viewer/oemmndcbldboiebfnladdacbdfmadadm)).
 
 ## Prepare sources
-1. Install Vimium++ and PDF Viewer on your browser
+1. Install Vimium C and PDF Viewer on your browser
 2. Go to Chrome's `User Data` folder,
   which may be "`C:\Users\<your username>\AppData\Local\Google\Chrome\User Data`" on Windows
 3. search the folder "Default" for a folder named "oemmndcbldboiebfnladdacbdfmadadm",
@@ -37,15 +37,15 @@ So here's a tutorial about how to create such an extension
 2. click the newly visible button "`Load unpacked extension...`" and choose the work folder to load it as an extension
 3. now Chrome will assign a new unique ID for the new extension, which is shown on chrome://extension,
   and remember it (e.g. "`nacjakoppgmdcpemlfnfegmlhipddanj`")
-4. go to the Vimium++ Options page, **in advanced options add the ID into the "White list of other extension IDs"**,
+4. go to the Vimium C Options page, **in advanced options add the ID into the "White list of other extension IDs"**,
   and then save changes
-5. open pages of the new extension and now Vimium++ should work perfectly.
-6. if the modified extension is PDF Viewer, then just open a PDF file and Vimium++ will be able to mark most buttons
+5. open pages of the new extension and now Vimium C should work perfectly.
+6. if the modified extension is PDF Viewer, then just open a PDF file and Vimium C will be able to mark most buttons
 
 ## Some comments
-The key changes are: `<script>` in HTML files, changing CSP and removing `"key":` line in `manifest.json`, and add wanted extension IDs into Vimium++'s white list for injection.
+The key changes are: `<script>` in HTML files, changing CSP and removing `"key":` line in `manifest.json`, and add wanted extension IDs into Vimium C's white list for injection.
 
-Usually Vimium works perfectly on extension environments, but if any bug or crash is found, please file an issue on https://github.com/gdh1995/vimium-plus/issues . Thanks for your help.
+Usually Vimium works perfectly on extension environments, but if any bug or crash is found, please file an issue on https://github.com/gdh1995/vimium-c/issues . Thanks for your help.
 
 For example, a modified `viewer.html` from PDF Viewer looks like:
 ![modified result of viewer.html](injection-modified-viewer.html.jpg)
