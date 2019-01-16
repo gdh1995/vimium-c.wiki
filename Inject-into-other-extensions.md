@@ -1,7 +1,7 @@
 (This page is only for advanced users)
 
-Vimium C is carefully designed and provides a convenient injector to run onto pages of other extensions,
-as soon as one extension declares itself has Vimium C supports.
+Vimium C is carefully designed and provides a convenient injector to run onto pages of another extension,
+as soon as the extension declares that itself has Vimium C supports.
 
 So here's a tutorial about how to create such an extension
 (e.g. the official [PDF Viewer](https://chrome.google.com/webstore/detail/pdf-viewer/oemmndcbldboiebfnladdacbdfmadadm)).
