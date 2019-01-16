@@ -43,9 +43,9 @@ So here's a tutorial about how to create such an extension
 6. if the modified extension is PDF Viewer, then just open a PDF file and Vimium C will be able to mark most buttons
 
 ## Some comments
-The key changes are: `<script>` in HTML files, changing CSP and removing `"key":` line in `manifest.json`, and add wanted extension IDs into Vimium C's white list for injection.
+The key changes are: **`<script>` in HTML files**, **changing CSP** and removing `"key":` line in `manifest.json`, and add **wanted extension IDs into Vimium C's white list** for injection.
 
-Usually Vimium works perfectly on extension environments, but if any bug or crash is found, please file an issue on https://github.com/gdh1995/vimium-c/issues . Thanks for your help.
+Usually Vimium C works perfectly on extension environments, but if any bug or crash is found, please file an issue on https://github.com/gdh1995/vimium-c/issues . Thanks for your help.
 
 For example, a modified `viewer.html` from PDF Viewer looks like:
 ![modified result of viewer.html](injection-modified-viewer.html.jpg)
