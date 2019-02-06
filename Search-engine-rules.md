@@ -6,7 +6,7 @@ Warning: The whole schema of search engine rules is so complicated that I sugges
 
 A rule, usual a line of text, consists of such parts:
 
-`<keywords> ":" <url-pattern> [ [parsing-prefix] "re="<parsing-regexp>] <...display-name>`
+`<keywords> ":" <url-pattern> ["blank="<url-for-blank-query>] [ [parsing-prefix] "re="<parsing-regexp>] <...display-name>`
 
 Commonly, between every two neighboring parts can be any spaces, except a special case of `<url-pattern>` and that "`re=`" must be closed followed by `<parsing-regexp>`.
 
@@ -24,7 +24,8 @@ A `<keywords>` can consist of multiple keywords: `<keyword1> ...["|" <other-keyw
 
 `<url-pattern>` is used to build search URLs. Basically, it is **a common URL** whose query words are replaced with "`$s`" (or "`%s`", for backwards compatibility)
   * then Vimium C will "url-encode" and splice your query words using a delimiter of "`+`" and format a complete URL to open it
-* "`$S`" (upper-case "S") can also be used, then the delimiter will be "`%20`", and non-English words will not be "url-encoded"
+* "`$S`" (upper-case "S") can also be used, then the delimiter will be "`%20`", and non-English words will not be "url-encoded".
+  * "`%S`" is treated just as "`$s`".
 * if there's a "` `" (space character) following the "`\`" (backslash), then the next part is also treated as a part of `<url-pattern>`,<br/>
   and the "`\ `" is simplely translated into "` `" (a single space character)
 * if after "`$s`" / "`$S`" is like "`{...}`", then the content means the delimiter of query words or the pattern of spliced text
@@ -34,6 +35,10 @@ A `<keywords>` can consist of multiple keywords: `<keyword1> ...["|" <other-keyw
   * "`$s{$1/$+2}`" means: `<url-encoded_query-word1> "/" <url-encoded_query-word2> ...["+" <url-encoded_other-query-words>]`
   * "`$s{$1/$-1}`" means: `<url-encoded_query-word1> "/" <url-encoded_last-query-word>`
   * "`$s{$1/$0}`" means: `<url-encoded_query-word1> "/" <url-encoded_query-word1>  ...["+" <url-encoded_query-word_2-to-N>]`
+
+## URL for Blank Query
+
+If the query is empty, then use this URL on building, instead of replacing "`$s`" with an empty string.
 
 ## Parsing Regexp Pattern
 
