@@ -38,7 +38,7 @@ A `<keywords>` can consist of multiple keywords: `<keyword1> ...["|" <other-keyw
 
 ## URL for Blank Query
 
-If the query is empty, then use this URL on building, instead of replacing "`$s`" with an empty string.
+If the query is empty, then return this URL on building, instead of replacing "`$s`" with an empty string.
 
 ## Parsing Regexp Pattern
 
