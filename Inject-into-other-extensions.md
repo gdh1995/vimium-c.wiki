@@ -18,9 +18,11 @@ So here's a tutorial about how to create such an extension
 2. and open them using a good text editor / IDE (like Notepad++ and Visual Studio Code)
 3. find "`</head>`", and if the text doesn't exist, find "`</body>`" or even "`</html>`"
 4. insert a line of `<script type="text/javascript" src="chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/lib/injector.js"></script>` before the found position
+  * if Vimium C has a different ID (the options page is not chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/pages/options.html)
+  * you will need to modify the URL above and replace the URL's [origin](https://developer.mozilla.org/en-US/docs/Web/API/HTMLHyperlinkElementUtils/origin) part.
 5. repeat the step above on all HTML files, and save all changes
 
-## Modify extension properties
+## Modify extension properties (only required on Chrome)
 1. open `manifest.json` using your text editor
 2. find the line containing "`content_security_policy`",
   and insert "` chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/`" (note the beginning space character)
@@ -41,6 +43,23 @@ So here's a tutorial about how to create such an extension
   and then save changes
 5. open pages of the new extension and now Vimium C should work perfectly.
 6. if the modified extension is PDF Viewer, then just open a PDF file and Vimium C will be able to mark most buttons
+
+## Notes for Firefox
+
+Firefox generates a different UUID for the same extension everytime you install it, making the URL of "injector.js" is uncertain. Therefore, Vimium C puts its UUID into the response for message "99" on Firefox since version 1.74.
+
+``` javascript
+browser.runtime.sendMessage('vimium-c@gdh1995.cn', { handler: 99 }).then(res => {
+  const { host } = res;
+  console.log(host); // for example, log "d1ba02e9-ec90-46dc-8623-69e15961cc86"
+  // localStorage.vimiumHost = host; // may cache it for further usages
+  const injector = `moz-extension://${host}/lib/injector.js`;
+  const script = document.createElement('script');
+  script.src = injector;
+  document.head.appendChild(script);
+});
+
+```
 
 ## Some comments
 The key changes are: **`<script>` in HTML files**, **changing CSP** and removing `"key":` line in `manifest.json`, and add **wanted extension IDs into Vimium C's white list** for injection.
