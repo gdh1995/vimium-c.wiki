@@ -9,3 +9,6 @@ Common questions:
 Advanced usages:
 * how to [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)
 * how to [inject Vimium C into other extensions](https://github.com/gdh1995/vimium-c/wiki/Inject-into-other-extensions)
+
+Misc:
+* [Known issues on previous and latest versions of Chrome](https://github.com/gdh1995/vimium-c/wiki/Known-issues-on-various-versions-of-Chrome)
