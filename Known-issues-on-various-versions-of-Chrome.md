@@ -24,3 +24,5 @@ Here're some issues still existing on the master branch, which are mostly caused
 * *When ver 69*, Chrome disables `requestAnimationFrame` on some sandboxed pages, so Vimium C can not scroll them smoothly.
 * *Before ver 72*, Chrome doesn't provide any method to detect how many navigation historys a page has,
   so "a large number" + "key for `goBack` / `goForward`" may fail silently.
+* Currently, both Chrome and Firefox won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
+  so Vimium C can not respond on such system settings changes at once, and have to recheck them every minute.
