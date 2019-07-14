@@ -3,13 +3,13 @@ Welcome to the wiki of Vimium C!
 Most commands are just like Vimium's (https://github.com/philc/vimium/wiki).
 
 Common questions:
-* How do I [use another extension as Chrome's new tab](https://github.com/gdh1995/vimium-c/wiki/Use-another-extension-as-the-New-Tab)?
+* How to [use another extension as Chrome's new tab](https://github.com/gdh1995/vimium-c/wiki/Use-another-extension-as-the-New-Tab)?
 * How to [use keyboard shortcuts if my system language is not English](https://github.com/gdh1995/vimium-c/wiki/Use-in-another-keyboard-layout)?
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)?
 
 Advanced usages:
-* How do I [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)?
-* How do I [inject Vimium C into other extensions](https://github.com/gdh1995/vimium-c/wiki/Inject-into-other-extensions)?
+* How to [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)?
+* How to [inject Vimium C into other extensions](https://github.com/gdh1995/vimium-c/wiki/Inject-into-other-extensions)?
 
 Misc:
 * [Known issues on previous and latest versions of Chrome](https://github.com/gdh1995/vimium-c/wiki/Known-issues-on-various-versions-of-Chrome)
