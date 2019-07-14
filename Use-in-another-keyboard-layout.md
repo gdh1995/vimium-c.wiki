@@ -1,0 +1,87 @@
+By default, Vimium C has a list of key mappings for English keyboard layout, and then for computer systems which are neither in English nor with an IME, Vimium C is not out-of-the-box. Therefore here's some tips about how to use Vimium C comfortably on a different keyboard layout.
+
+### “mapKey” directive
+
+Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few differences (since v1.76)** compared with https://github.com/philc/vimium/wiki/Tips-and-Tricks#key-mapping . For example, for a key mapping line of `map ф a`, it will make Vimium C translate all keys with a main part of `ф` and zero or more modifier keys.
+* the main part will be changed to "`a`", an English letter which is lower-case format of "`A`"
+* then modifier keys will be taken into consideration
+  * if `Shift` key is being pressed (and no other modifier keys), the whole key will be translated into "`A`"
+  * if only `Ctrl` and `Shift` keys are being pressed, the translation result will be "`<c-s-a>`"
+
+**This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
+**`LinkHints` mode** and **visual mode** (entered from the command "`enterVisualMode`"). And in `LinkHints` mode you may skip the whole "mapKey" rules by specifying an option `mapKey=false` when mapping a key to commands like `LinkHints.activate`.
+
+There're some other usages and tips of "mapKey":
+* not only a character in one language can be mapped to one in another language, but also characters in a same language may be mapped at will
+* if a key's text representation is longer than 1 character, then it should be wrapped in "`<`" and "`>`"
+* **all the mappings can only be recongnized inside Vimium C**, and your browser and other web extensions don't know them
+* if the source key is not a single character, or it is UPPER CASE, then only the entirely matched key will be translated
+  * that is, for `mapKey F g`, Vimium C will translate every `F` key (`Shift` is on, other modifier keys are off) to a lower case character `g`,
+  * but other keys like `<a-f>` and `<c-s-f>` are kept unchanged
+  * and for `mapKey <esc> <f13>`, Vimium C will translate a single `Escape` key to `F13` key
+* If there's `mapKey <f1> <esc>`, then `F1` key can be used to exit some modes of Vimium C, just like the native `Escape`
+* The `unmapAll` directive will also cancel all previously defined "mapKey" rules
+
+### Map a keyboard layout to English
+
+With the help of "mapKey", now it's possible to make Vimium C ignore difference among several keyboard layouts. So you just need to map all keys in your keyboard layout to the corresponding English ones. Some relations may be found on https://en.wikipedia.org/wiki/Keyboard_layout and http://xahlee.info/kbd/keyboard_layout_keybinding.html , though you may need to verify all web information by yourself.
+
+### An example for Cyrillic layout (Russian and Ukrainian)
+
+This list is authored by [@ww7](https://github.com/ww7) and copied from https://github.com/gdh1995/vimium-c/issues/39#issuecomment-511213704 .
+
+``` vim
+mapKey й q
+mapKey ц w
+mapKey у e
+mapKey к r
+mapKey е t
+mapKey н y
+mapKey г u
+mapKey ш i
+mapKey щ o
+mapKey з p
+mapKey х [
+mapKey Х {
+mapKey ъ ]
+mapKey Ъ }
+mapKey ї ]
+mapKey Ї }
+# <space> after \
+mapKey ё \ 
+mapKey Ё |
+mapKey ґ \ 
+mapKey Ґ |
+mapKey ф a
+mapKey ы s
+mapKey і s
+mapKey в d
+mapKey а f
+mapKey п g
+mapKey р h
+mapKey о j
+mapKey л k
+mapKey д l
+mapKey ж ;
+mapKey Ж :
+mapKey э '
+mapKey Э "
+mapKey є '
+mapKey Є "
+mapKey я z
+mapKey ч x
+mapKey с c
+mapKey м v
+mapKey и b
+mapKey т n
+mapKey ь m
+mapKey б ,
+mapKey Б <
+mapKey ю .
+mapKey Ю >
+# '.' and ',' overrides (disables this keys for mappings)
+mapKey . / 
+mapKey , ?
+```
+
+The line of "`# <space> after \`" is to solve a bug before Vimium C v1.76.2, which is about the line connector character "`\`". Since Vimium C v1.76.2 you may write `mapKey ё \\` (two "`\`" characters before a line feeding character) to map "`ё`" to "`\`".
