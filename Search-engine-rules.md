@@ -10,7 +10,7 @@ A rule, usual a line of text, consists of such parts:
 
 Commonly, between every two neighboring parts can be any spaces, except a special case of `<url-pattern>` and that "`re=`" must be closed followed by `<parsing-regexp>`.
 
-If there's a `\` at the end of a line, the next line will also be joined into the current line, before the rule gets parsed.
+If there's a <kbd>\\</kbd> at the end of a line, the next line will also be joined into the current line, before the rule gets parsed. While a <kbd>\\\\</kbd> at line end means a single plain character of <kbd>\\</kbd>, without connecting lines.
 
 ## Keywords
 
