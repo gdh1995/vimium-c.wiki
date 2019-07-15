@@ -25,7 +25,7 @@ A `<keywords>` can consist of multiple keywords: `<keyword1> ...["|" <other-keyw
 `<url-pattern>` is used to build search URLs. Basically, it is **a common URL** whose query words are replaced with "`$s`" (or "`%s`", for backwards compatibility)
   * then Vimium C will "url-encode" and splice your query words using a delimiter of "`+`" and format a complete URL to open it
 * "`$S`" (upper-case "S") can also be used, then the delimiter will be "`%20`", and non-English words will not be "url-encoded".
-  * "`%S`" is treated just as "`$s`".
+  * "`%S`" is treated just as "`$S`".
 * if there's a "` `" (space character) following the "`\`" (backslash), then the next part is also treated as a part of `<url-pattern>`,<br/>
   and the "`\ `" is simplely translated into "` `" (a single space character)
 * if after "`$s`" / "`$S`" is like "`{...}`", then the content means the delimiter of query words or the pattern of spliced text
@@ -42,7 +42,7 @@ If the query is empty, then return this URL on building, instead of replacing "`
 
 ## Parsing Regexp Pattern
 
-`<parsing-regexp>` will be used by Vimium C to parse URLs of web pages, like Goolge search result pages, to learn what you're searching. This part can be omitted, and Vimium C will try its best to understand the <url-pattern> to find a parsing pattern. To write it, you need basic knowledgement about regexp
+`<parsing-regexp>` will be used by Vimium C to parse URLs of web pages, like Google search result pages, to learn what you're searching. This part can be omitted, and Vimium C will try its best to understand the <url-pattern> to find a parsing pattern. To write it, you need basic knowledgement about regexp
 
 * `<parsing-prefix>` is used to match prefixes of page URLs, and a parsing regexp will be applied if only it gets matched
   * for `http://` / `https://` pages, this protocol part and "`://`" will be stripped before matching.
@@ -63,4 +63,4 @@ This part is "url-decoded" and then displayed on Vomnibar, and allows any white 
 * If a line starts with "`#`", "`"`" or "`!`", it means a comment line and will be ignored.
 * A keyword can not be "`__proto__`", otherwise it will be skipped
 * In the recommended settings (can be imported on options page), there're some rules whose `<url-pattern>` is a simple "`.`". They're used to declare multiple parsing regexp patterns for the same keyword.
-  * For example, the "`bing`" keyword has multiple rules, and most of them only contributes to parsing regexp patterns, while the last rule will override eailier "`.`"s and provide a real `<url-pattern>`.
+  * For example, the "`bing`" keyword has multiple rules, and most of them only contributes to parsing regexp patterns, while the last rule will override earlier "`.`"s and provide a real `<url-pattern>`.
