@@ -24,7 +24,7 @@ A `<keywords>` can consist of multiple keywords: `<keyword1> ...["|" <other-keyw
 
 `<url-pattern>` is used to build search URLs. Basically, it is **a common URL** whose query words are replaced with "`$s`" (or "`%s`", for backwards compatibility)
   * then Vimium C will "url-encode" and splice your query words using a delimiter of "`+`" and format a complete URL to open it
-* "`$S`" (upper-case "S") can also be used, then the delimiter will be "`%20`", and non-English words will not be "url-encoded".
+* "`$S`" (upper-case "S") can also be used, then the delimiter will be "` `" (an English space character), and non-English words will not be "url-encoded".
   * "`%S`" is treated just as "`$S`".
 * if there's a "` `" (space character) following the "`\`" (backslash), then the next part is also treated as a part of `<url-pattern>`,<br/>
   and the "`\ `" is simplely translated into "` `" (a single space character)
