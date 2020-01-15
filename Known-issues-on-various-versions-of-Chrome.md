@@ -26,4 +26,3 @@ Here're some issues still existing on the master branch, which are mostly caused
   so "a large number" + "key for `goBack` / `goForward`" may fail silently.
 * Currently, both [Chrome](https://bugs.chromium.org/p/chromium/issues/detail?id=968651) and [Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1561546) won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
   so Vimium C can not respond on such system settings changes at once, and has to recheck them every minute.
-* Chrome has a command line switch of "[--disable-reading-from-canvas](https://peter.sh/experiments/chromium-command-line-switches/#disable-reading-from-canvas)", and it will break Vimium C's feature of dynamic extension icons.
