@@ -26,7 +26,7 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
   * `avg`,`average`: compute average of a list of numbers
   * e.g. `vimium://math 2 * sin(PI / 4)` returns "`1.414213562373095`"
   * e.g. `vimium://sum 1 2 3 4` returns "`10`"
-* `copy`,`cp`,`c`: copy some text into the system clipboard
+* `copy`,`cp`: copy some text into the system clipboard
   * e.g. `vimium://copy text-to-be-copy` copies "`text-to-be-copy`"
 * `copy-url`,`search-copy`,`search.copy`,`url-copy`:
   * convert text into a complete URL, "execute" it (if possible) and then copy
@@ -35,8 +35,15 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
 * `url`,`u`,`search`: convert text (with / without a keyword) into a complete URL
   * `vimium://url g vimium c` returns "`https://www.google.com.hk/search?ie=utf-8&q=vimium+c`"
   * `vimium://url hello` returns "`https://www.baidu.com/s?ie=utf-8&wd=hello`" (if baidu is the default search engine)
-* `parse`,`decode`,`p`:
+* `parse`,`decode`:
   * smartly parse what you're searching and re-search with a new search engine
+* `paste`:
+  * (since v1.80.0) access text from your system clipboard and convert to a URL
+  * (since v1.80.1) `paste` can be followed by a list of `sed` rules, and their delimeter is the `Space` character
+* `cd` (since v1.80.1):
+  * construct URLs just like `cd` in terminal. Usage: `vimium://cd <jump-level> [new-sub-path [any-URL]]`
+  * E.g. `vimium://cd ... vimium-c/pulls https://github.com/gdh1995/vimium/issues` will be converted to `https://github.com/gdh1995/vimium-c/pulls`
+  * `vimium://cd /.. pulls https://github.com/gdh1995/vimium/issues` will also be converted to `https://github.com/gdh1995/vimium-c/pulls`
 * `status`,`state`: change Vimium C's working status on the current tab
   * have 4 sub-commands: `toggle`, `disable`, `enable` and `reset`
   * e.g. `vimium://status enable` enables Vimium C and ignores any exclusion rules
