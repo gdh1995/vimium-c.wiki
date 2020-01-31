@@ -8,8 +8,10 @@ Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few diff
   * if `Shift` key is being pressed (and no other modifier keys), the whole key will be translated into "`A`"
   * if only `Ctrl` and `Shift` keys are being pressed, the translation result will be "`<c-s-a>`"
 
-**This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
+**Before v1.81, This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
 **`LinkHints` mode** and **visual mode** (entered from the command "`enterVisualMode`"). And in `LinkHints` mode you may skip the whole "mapKey" rules by specifying an option `mapKey=false` when mapping a key to commands like `LinkHints.activate`.
+
+**Since v1.81, this directive takes effects in all modes**, and any `mapKey=false` option won't be obeyed by Vimium C. This version also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
 
 There're some other usages and tips of "mapKey":
 * not only a character in one language can be mapped to one in another language, but also characters in a same language may be mapped at will
@@ -18,8 +20,8 @@ There're some other usages and tips of "mapKey":
 * if the source key is not a single character, or it is UPPER CASE, then only the entirely matched key will be translated
   * that is, for `mapKey F g`, Vimium C will translate every `F` key (`Shift` is on, other modifier keys are off) to a lower case character `g`,
   * but other keys like `<a-f>` and `<c-s-f>` are kept unchanged
-  * and for `mapKey <esc> <f13>`, Vimium C will translate a single `Escape` key to `F13` key
-* If there's `mapKey <f1> <esc>`, then `F1` key can be used to exit some modes of Vimium C, just like the native `Escape`
+  * and for `mapKey <esc> <f13>`, Vimium C will translate a single <kbd>Escape</kbd> key to <kbd>F13</kbd> key
+* If there's `mapKey <f1> <esc>`, then <kbd>F1</kbd> key can be used to exit some modes of Vimium C, just like the native <kbd>Escape</kbd>
 * The `unmapAll` directive will also cancel all previously defined "mapKey" rules
 
 ### Map a keyboard layout to English
