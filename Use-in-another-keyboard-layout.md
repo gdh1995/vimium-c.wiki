@@ -8,10 +8,10 @@ Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few diff
   * if `Shift` key is being pressed (and no other modifier keys), the whole key will be translated into "`A`"
   * if only `Ctrl` and `Shift` keys are being pressed, the translation result will be "`<c-s-a>`"
 
-**Before v1.81, This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
+**Before v1.80.1, This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
 **`LinkHints` mode** and **visual mode** (entered from the command "`enterVisualMode`"). And in `LinkHints` mode you may skip the whole "mapKey" rules by specifying an option `mapKey=false` when mapping a key to commands like `LinkHints.activate`.
 
-**Since v1.81, this directive takes effects in all modes**, and any `mapKey=false` option won't be obeyed by Vimium C. This version also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
+**Since v1.80.1, this directive takes effects in all modes**, and any `mapKey=false` option won't be obeyed by Vimium C. This version also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
 
 There're some other usages and tips of "mapKey":
 * not only a character in one language can be mapped to one in another language, but also characters in a same language may be mapped at will
