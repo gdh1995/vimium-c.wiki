@@ -12,4 +12,5 @@ Advanced usages:
 * How to [inject Vimium C into other extensions](https://github.com/gdh1995/vimium-c/wiki/Inject-into-other-extensions)?
 
 Misc:
+* [List of all commands](https://github.com/gdh1995/vimium-c/wiki/List-of-all-commands)
 * [Known issues on previous and latest versions of Chrome](https://github.com/gdh1995/vimium-c/wiki/Known-issues-on-various-versions-of-Chrome)
