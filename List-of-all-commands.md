@@ -1,4 +1,4 @@
-This page lists all possible commands of Vimium C. The list of available options for most frontend commands can be seen in `CmdOptions` of [types/messages.d.ts](https://github.com/gdh1995/vimium-c/blob/master/types/messages.d.ts).
+This page lists all available commands in Vimium C (up to v1.81.5). The list of available options for most frontend commands can be seen in `CmdOptions` of [types/messages.d.ts](https://github.com/gdh1995/vimium-c/blob/master/types/messages.d.ts).
 
 ``` json
 [
