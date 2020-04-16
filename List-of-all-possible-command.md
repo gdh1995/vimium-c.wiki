@@ -1,4 +1,4 @@
-This part list all possible command for vimium-c
+This page lists all possible commands of Vimium C. The list of available options for most frontend commands can be seen in `CmdOptions` of [types/messages.d.ts](https://github.com/gdh1995/vimium-c/blob/master/types/messages.d.ts).
 
 ``` json
 [
@@ -12,11 +12,12 @@ This part list all possible command for vimium-c
   "LinkHints.activateModeToHover",
   "LinkHints.activateModeToLeave",
   "LinkHints.activateModeToOpenImage",
-  "LinkHints.activateModeToOpenIncognito",
   "LinkHints.activateModeToOpenInNewForegroundTab",
   "LinkHints.activateModeToOpenInNewTab",
+  "LinkHints.activateModeToOpenIncognito",
   "LinkHints.activateModeToOpenVomnibar",
   "LinkHints.activateModeToSearchLinkText",
+  "LinkHints.activateModeToUnhover",
   "LinkHints.activateModeWithQueue",
   "LinkHints.unhoverLast",
   "Marks.activate",
@@ -39,6 +40,7 @@ This part list all possible command for vimium-c
   "blank",
   "clearCS",
   "clearFindHistory",
+  "closeDownloadBar",
   "closeOtherTabs",
   "closeTabsOnLeft",
   "closeTabsOnRight",
@@ -49,6 +51,7 @@ This part list all possible command for vimium-c
   "debugBackground",
   "discardTab",
   "duplicateTab",
+  "editText",
   "enableCSTemp",
   "enterFindMode",
   "enterInsertMode",
@@ -63,6 +66,7 @@ This part list all possible command for vimium-c
   "goPrevious",
   "goToRoot",
   "goUp",
+  "joinTabs",
   "lastTab",
   "mainFrame",
   "moveTabLeft",
@@ -110,6 +114,7 @@ This part list all possible command for vimium-c
   "searchAs",
   "searchInAnother",
   "showHelp",
+  "showTip",
   "simBackspace",
   "switchFocus",
   "toggleCS",
@@ -119,11 +124,8 @@ This part list all possible command for vimium-c
   "toggleSwitchTemp",
   "toggleViewSource",
   "toggleVomnibarStyle",
-  "closeDownloadBar",
-  "showTip",
   "visitPreviousTab",
   "zoomIn",
-  "zoomOut",
-  "focusOptions"
+  "zoomOut"
 ]
 ```
