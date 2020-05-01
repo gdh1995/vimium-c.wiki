@@ -1,0 +1,28 @@
+Vimium C supports command URLs for switching exclusion keys dynamically, exclusions keys only for hooking and global shortcuts:
+* It handles URLs like `vimium://status <enable|disable|toggle|reset>` specially
+  * `enable` will make Vimium C enabled (just like no exclusion rules matched), on all iframes of a current tab
+  * `disable` does conversed actions (just like `Keys` in exclusions is empty)
+  * such status are temporary, and will be cleared when a tab gets reloaded / visits another URL
+* Its `Keys` in exclusion rules can be used to specify an allow list of usable key mappings
+  * if `keys` starts with `^ `, then following keys means an allow list
+  * if not, the `keys` means a list of "composed keys", separated by space characters
+* It provides some global shortcuts (those on `chrome://extensions/shortcuts` or Firefox's `about:addons`), and their function can be configured arbitrarily
+  * `shortcut userCustomized1 command="openUrl" url="..."` (in custom key mappings) means to open a new tab when the shortcut `User Customized 1` gets triggered.
+
+The 3 above are able to satisfy most needs to switch Vimium C statuses.
+
+### How to toggle "pass keys"
+
+**For example**: `map <f7> openUrl url="vimium://status\u0020toggle\u0020^\u0020<f7>"` in key mappings
+
+**Explain**:
+* `openUrl` means to execute specified URL / URLs, and following `url=` is a JSON-encoded URL
+* the url above is `vimium://status toggle ^ <f7>` (each `\u0020` means a space character)
+* `vimium://status` means to switch / setup working status of Vimium C for a current tab
+* `toggle` means to switch among `enabled`, `disabled` and `reset`
+* `^ <f7>` means that, when a next status is `disabled`, Vimium C will still hook `<f7>` and trigger commands.
+  * you may also write multiple keys here, like `^ <f7> <f8> <c-i>`
+
+**Expected effect**: you can press <kbd>\<f7></kbd> and then Vimium C will turn off on a current tab; while a second <kbd>\<f7></kbd> will re-enable Vimium C.
+
+Vimium C also supports `vimium://status reset`, which is used to clear temporary status and apply exclusion rules again.
