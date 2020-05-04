@@ -6,6 +6,7 @@ Common questions:
 * How to [use another extension as Chrome's new tab](https://github.com/gdh1995/vimium-c/wiki/Use-another-extension-as-the-New-Tab)?
 * How to [use keyboard shortcuts if my system language is not English](https://github.com/gdh1995/vimium-c/wiki/Use-in-another-keyboard-layout)?
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)?
+* How to [trigger commands in an input box](https://github.com/gdh1995/vimium-c/wiki/Trigger-commands-in-an-input-box)?
 
 Advanced usages:
 * How to [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)?
