@@ -7,6 +7,7 @@ Common questions:
 * How to [use keyboard shortcuts if my system language is not English](https://github.com/gdh1995/vimium-c/wiki/Use-in-another-keyboard-layout)?
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)?
 * How to [trigger commands in an input box](https://github.com/gdh1995/vimium-c/wiki/Trigger-commands-in-an-input-box)?
+* How to [style the UI of Vimium C using Custom CSS](https://github.com/gdh1995/vimium-c/wiki/Style-the-UI-of-Vimium-C-using-Custom-CSS)
 
 Advanced usages:
 * How to [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)?
@@ -16,3 +17,4 @@ Advanced usages:
 Misc:
 * [List of all commands](https://github.com/gdh1995/vimium-c/wiki/List-of-all-commands)
 * [Known issues on previous and latest versions of Chrome](https://github.com/gdh1995/vimium-c/wiki/Known-issues-on-various-versions-of-Chrome)
+* [Donation list | 捐赠列表](https://github.com/gdh1995/vimium-c/wiki/Donation-List)
