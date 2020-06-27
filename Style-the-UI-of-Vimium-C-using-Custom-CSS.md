@@ -35,3 +35,15 @@ In addition, you need to select the class `D` for some elements when dark mode i
 /* #ui */
 .HUD.D:after { background: black; }
 ```
+
+## Work with #enable-force-dark
+
+If you have activated `Force Dark Mode for Web Contents` in `chrome://flags`, the color of hint characters will be reversed to `black`, but its background won't. This will make hint markers very hard to read.
+
+I haven't found a way to change the white color, while fortunately there's a working-around: change the background color instead. And you may try:
+``` css
+.LH { background: green; }
+.LH { border: 0.5px solid lightgreen; }
+```
+
+This idea is from Koolstr (https://github.com/gdh1995/vimium-c/issues/111#issuecomment-583569154).
