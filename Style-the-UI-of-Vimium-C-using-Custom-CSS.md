@@ -15,6 +15,8 @@ Make sure you have the following structure by placing CSS comments depending on 
 [ Rules for the FindBar go here. ]
 ```
 
+Note: v1.83.4 has a regression and here's the fix: [#152 (comment)](https://github.com/gdh1995/vimium-c/issues/152#issuecomment-646406103).
+
 ## Finding element classes and ids
 
 Use your browser's "Inspect Element" feature (this can be accessed by pressing <kbd>Ctrl+Shift+C</kbd> in Firefox or Chromium/Chrome) on the element you want to style.
@@ -46,4 +48,4 @@ I haven't found a way to change the white color, while fortunately there's a wor
 .LH { border: 0.5px solid lightgreen; }
 ```
 
-This idea is from Koolstr (https://github.com/gdh1995/vimium-c/issues/111#issuecomment-583569154).
+This idea is from Koolstr ([(#111 (comment)](https://github.com/gdh1995/vimium-c/issues/111#issuecomment-583569154)).
