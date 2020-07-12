@@ -13,6 +13,10 @@ Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few diff
 
 **Since v1.80.1, this directive takes effects in all modes**, and any `mapKey=false` option won't be obeyed by Vimium C. This version also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
 
+**Since v1.84.1, mapped long keys ending with `:i` always work in a plain insert mode**.
+* for example, `map <c-j:i> editText run="auto,forward,line"` will move caret down by a line, only in insert mode
+* not in any global insert mode of `enterInsertMode`
+
 There're some other usages and tips of "mapKey":
 * not only a character in one language can be mapped to one in another language, but also characters in a same language may be mapped at will
 * if a key's text representation is longer than 1 character, then it should be wrapped in "`<`" and "`>`"
