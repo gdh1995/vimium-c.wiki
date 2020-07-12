@@ -4,7 +4,7 @@ Most commands are just like Vimium's (https://github.com/philc/vimium/wiki).
 
 Common questions:
 * How to [use another extension as Chrome's new tab](https://github.com/gdh1995/vimium-c/wiki/Use-another-extension-as-the-New-Tab)?
-* How to [use keyboard shortcuts if my system language is not English](https://github.com/gdh1995/vimium-c/wiki/Use-in-another-keyboard-layout)?
+* How to [use keyboard shortcuts if my system language is not English](https://github.com/gdh1995/vimium-c/wiki/Use-in-another-keyboard-layout) or map key A to key B by some conditions?
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)?
 * How to [trigger commands in an input box](https://github.com/gdh1995/vimium-c/wiki/Trigger-commands-in-an-input-box)?
 * How to [style the UI of Vimium C using Custom CSS](https://github.com/gdh1995/vimium-c/wiki/Style-the-UI-of-Vimium-C-using-Custom-CSS)
