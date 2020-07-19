@@ -10,5 +10,6 @@ Here're some people who have donated any amount of money to gdh1995@qq.com for V
 This list may be incomplete, just because I only maintains Vimium C in my rest time. Thanks for your understanding, and I'll update it if needed every several weeks.
 
 Here're some links to donate for this project:
+* Open Collective: https://opencollective.com/vimium-c
 * Alipay / 支付宝 : https://github.com/gdh1995/vimium-c#donate
 * PayPal: https://www.paypal.me/gdh1995 (accout: gdh1995@qq.com)
