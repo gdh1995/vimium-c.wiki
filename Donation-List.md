@@ -6,6 +6,7 @@ Here're some people who have donated any amount of money to gdh1995@qq.com for V
 4. \*\* JiaC\*\* at 2020-05-26 19:17, 19:21 UTC+8
 5. \*\*Chi at 2020-06-15 00:31 UTC+8
 6. \*\*Yan at 2020-07-22 17:24 UTC+8
+7. (incognito) at 2020-08-05 through Open Collective
 
 #### Comments
 
