@@ -14,5 +14,6 @@ This list may be incomplete, just because I only maintains Vimium C in my rest t
 
 Here're some links to donate for this project:
 * Open Collective: https://opencollective.com/vimium-c
-* Alipay / 支付宝 : https://github.com/gdh1995/vimium-c#donate
+* Alipay / 支付宝: https://github.com/gdh1995/vimium-c#donate
+* WeChat / 微信: https://github.com/gdh1995/vimium-c#donate
 * PayPal: https://www.paypal.me/gdh1995 (accout: gdh1995@qq.com)
