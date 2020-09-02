@@ -29,13 +29,15 @@ Some elements of the Vimium C UI (like the HUD) are not picked up by the Inspect
 
 If you'd like to have a customized dark theme, you can use your styles *on top of* Vimium C's built-in dark mode. The advantage of this is that you don't have to write a rule for every element, only the ones you want to look different from the default rules.
 
-To do this, check the option "Auto switch between light and dark mode", or, if you don't have a dark theme enabled in your system settings, include `"styles": "light: dark"` in "Vomnibar settings" in the Options page. (The latter only affects the Vomnibar.)
+To do this, check the option "Auto switch between light and dark mode", or, if you don't have a dark theme enabled in your system settings, include `"styles": "dark"` in "Vomnibar settings" in the Options page. (The latter only affects the Vomnibar.)
 
-In addition, you need to select the class `D` for some elements when dark mode is active. For example, this is how you would style the HUD if you want its colour to be black:
+In addition, you may need to select the class `D` for some elements (note: not those Vomnibar iframe's) when dark mode is active. For example, this is how you would style the HUD if you want its colour to be black:
 
 ```
 /* #ui */
 .HUD.D:after { background: black; }
+/* #omni */
+#bar { background: #333; }
 ```
 
 ## Work with #enable-force-dark
