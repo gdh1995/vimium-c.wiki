@@ -26,4 +26,4 @@ Here're some issues still existing on the master branch, which are mostly caused
   so "a large number" + "key for `goBack` / `goForward`" may fail silently.
 * *When ver 83 (also 80 and 81 if `#cross-origin-isolation`)*, Chrome breaks Vomnibar on pages with a HTTP header of `Cross-Origin-Resource-Policy: cross-origin`.
 * Currently, both [Chrome](https://bugs.chromium.org/p/chromium/issues/detail?id=968651) and [Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1561546) won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
-  so Vimium C can not respond on such system settings changes at once, and has to recheck them every a minute.
+  so Vimium C can not respond on such system settings changes at once, and has to recheck them every minute.
