@@ -13,6 +13,7 @@ Advanced usages:
 * How to [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)?
 * How to [inject Vimium C into other extensions](https://github.com/gdh1995/vimium-c/wiki/Inject-into-other-extensions)?
 * How to [disable and re-enable it using a same hotkey](https://github.com/gdh1995/vimium-c/wiki/Enable-or-Disable-all-frames-by-a-shortcut)?
+* How to [... on Vomnibar](https://github.com/gdh1995/vimium-c/wiki/How-to-...-on-Vomnibar)?
 
 Misc:
 * [List of all commands](https://github.com/gdh1995/vimium-c/wiki/List-of-all-commands)
