@@ -26,3 +26,12 @@ The 3 above are able to satisfy most needs to switch Vimium C statuses.
 **Expected effect**: you can press <kbd>\<f7></kbd> and then Vimium C will turn off on a current tab; while a second <kbd>\<f7></kbd> will re-enable Vimium C.
 
 Vimium C also supports `vimium://status reset`, which is used to clear temporary status and apply exclusion rules again.
+
+### How to switch between two statuses
+
+Since v1.87.0, Vimium C adds support for:
+* `vimium://status toggle-disabled` can toggle between a default status and the `disabled` status
+* `vimium://status toggle-enabled` can toggle between a default status and the `enabled` status
+* `vimium://status toggle-next` can toggle among a default status, the `enabled` status and the `disabled` status
+
+And then, if you don't want an enabled status before switching to disabled, then you may use `map <c-i> openUrl url="vimium://status/toggle-disable/^\u0020<c-i>"` and it's only for "default“ and "disabled".
