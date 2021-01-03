@@ -10,7 +10,7 @@ Common questions:
 * How to [style the UI of Vimium C using Custom CSS](https://github.com/gdh1995/vimium-c/wiki/Style-the-UI-of-Vimium-C-using-Custom-CSS)
 
 Advanced usages:
-* How to [map a key to different commands on different websites (or other conditions)](https://github.com/gdh1995/vimium-c/wiki/How-to-map-a-key-to-different-commands-on-different-websites-(or-other-conditions))?
+* How to [map a key to different commands on different websites](https://github.com/gdh1995/vimium-c/wiki/Map-a-key-to-different-commands-on-different-websites) (or other conditions)?
 * How to [write advanced search engine rules](https://github.com/gdh1995/vimium-c/wiki/Search-engine-rules)?
 * How to [inject Vimium C into other extensions](https://github.com/gdh1995/vimium-c/wiki/Inject-into-other-extensions)?
 * How to [disable and re-enable it using a same hotkey](https://github.com/gdh1995/vimium-c/wiki/Enable-or-Disable-all-frames-by-a-shortcut)?
