@@ -19,10 +19,10 @@ env select element="select"
 
 map <c-j:i> runKey expect={"input":"<v-j1>","select":"<v-j2>"} keys="<v-j0>"
 map <c-k:i> runKey expect=[{"env":"input","keys":"<v-k1>"},{"env":"select","keys":"<v-k2>"}] keys="<v-k0>"
-map <v-j0> editText run="move,forward,line"
-map <v-k0> editText run="move,backward,line"
-map <v-j1> editText run="move,forward,character"
-map <v-k1> editText run="move,backward,character"
+map <v-j0> editText run="auto,forward,line"
+map <v-k0> editText run="auto,backward,line"
+map <v-j1> editText run="auto,forward,character"
+map <v-k1> editText run="auto,backward,character"
 map <v-j2> scrollSelect
 map <v-k2> scrollSelect dir=-1
 ```
