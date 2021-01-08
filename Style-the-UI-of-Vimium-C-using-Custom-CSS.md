@@ -13,9 +13,10 @@ Make sure you have the following structure by placing CSS comments depending on 
 
 /* #find */
 [ Rules for the FindBar go here. ]
-```
 
-Note: v1.83.4 has a regression and here's the fix: [#152 (comment)](https://github.com/gdh1995/vimium-c/issues/152#issuecomment-646406103) .
+/* #find:host */
+[ Rules _for web pages while only enabled when there's a FindMode_ go here. ]
+```
 
 ## Finding element classes and ids
 
