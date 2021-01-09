@@ -1,6 +1,6 @@
 Since v1.88.0, Vimium supports a much more powerful `runKey` command and a special directive of `env`, and then users may trigger different commands with a same key, on different websites or for different active elements in current page.
 
-* `env` is to declare a group of conditions (as an "environments"), and its syntax is `env <name> condition1="..." condition2="..."`
+* `env` is to declare a group of conditions (as an "environment"), and its syntax is `env <name> condition1="..." condition2="..."`
   * `name` can be any string if only it has no white space characters
   * on v1.88.0, there're 2 supported conditions: `host` and `element`
   * the usage of `host` condition is just like URL patterns of exclusion rules, while when it's a RegExp, it must start with `^`
