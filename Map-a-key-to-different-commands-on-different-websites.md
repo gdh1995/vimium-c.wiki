@@ -28,3 +28,15 @@ map <v-k2> scrollSelect dir=-1
 ```
 
 Note: `<v-***>` is also a new syntax since v1.88.0. It focuses on declaring a "fake" composed key to use in `mapkey` and `runKey`, and can improve the performance of looking up keys slightly.
+
+Another example showing the `runKey` command combined with the `match` option for link hints on a specific website:
+
+```
+env hn host="https://news.ycombinator.com/"
+
+map F runKey expect={"hn":"<v-fhn>"} keys="<v-fd>"
+map <v-fd> LinkHints.activateModeToOpenInNewTab
+map <v-fhn> LinkHints.activateModeToOpenInNewTab match=".storylink"
+```
+
+This highlights only the actual external links on the Hacker News frontpage that can be opened in a new tab. You could do the same for `f`, however, if you leave that as it is, you can still use it to highlight the links to comment pages (and perhaps toggle to open them in a new tab using `Ctrl` in highlight mode).
