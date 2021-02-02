@@ -7,10 +7,14 @@ Here're some people who have donated any amount of money to gdh1995@qq.com for V
 5. \*\*Chi at 2020-06-15 00:31 UTC+8
 6. \*\*Yan at 2020-07-22 17:24 UTC+8
 7. (incognito) at 2020-08-05 through Open Collective
-
 8. some others...
 
-1. \* Bak at 2020-11-18 00:21 UTC+8
+
+#### Sales Records
+
+The below are as receipts of money from PayPal "shopping" (I suggestion using transfers directly instead of this, because in the shopping procedure PayPal will take quite a bit service charge):
+
+1. C. * * Alejandro 2021-02-02
 
 #### Comments
 
