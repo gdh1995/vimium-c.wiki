@@ -2,10 +2,11 @@ Since v1.88.0, Vimium supports a much more powerful `runKey` command and a speci
 
 * `env` is to declare a group of conditions (as an "environment"), and its syntax is `env <name> condition1="..." condition2="..."`
   * `name` can be any string if only it has no white space characters
-  * on v1.88.0, there're 2 supported conditions: `host` and `element`
+  * since v1.88.2, there're **3 supported conditions**: `host`, `element` and `fullscreen`
   * the usage of `host` condition is just like URL patterns of exclusion rules, while when it's a RegExp, it must start with `^`
     * just a tip: for `about:blank` or similar iframes, use a URL of the whole tab instead (so do exclusion patterns)
   * the value of `element` can be a [basic CSS selector](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors#Types_of_selectors) (no space, `>` or `~`, but `,` is accepted), like a tag name / class name / id / class+attr.
+  * `fullscreen` can be a boolean value, and it only checks fullscreen status caused by JavaScript code, but not status from browser's shortcuts like <kbd>F11</kbd>
 * then `runKey` mainly has two options: `expect` and `keys`
   * `expect` can be a dict mapping environment names to keys, or an array of `{"env":"...","keys":"..."}`
   * if an environment matches a current situations, then use its corresponding `keys` and the count received by `runKeys` to trigger another `map` rule
