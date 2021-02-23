@@ -23,4 +23,4 @@ In some situation, the option seems to cause a much stronger constraint than use
 #### Reference
 
 - <a name="ref-1">1.</a> https://www.webnots.com/option-or-alt-key-shortcuts-to-insert-symbols-in-mac-os-x/
-- <a name="ref-2">2.</a> Wiki:<a href="Use-in-another-keyboard-layout">How to use in another keyboard layout</a>
+- <a name="ref-2">2.</a> Wiki: <a href="Use-in-another-keyboard-layout">How to use in another keyboard layout</a>
