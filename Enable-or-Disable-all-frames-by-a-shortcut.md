@@ -35,3 +35,11 @@ Since v1.87.0, Vimium C adds support for:
 * `vimium://status toggle-next` can toggle among a default status, the `enabled` status and the `disabled` status
 
 And then, if you don't want an enabled status before switching to disabled, then you may use `map <c-i> openUrl url="vimium://status/toggle-disable/^\u0020<c-i>"` and it's only for "default“ and "disabled".
+
+### A 2-step way using the popup dialog
+
+When you happen to want disable Vimium C for a while, you can turn off it by clicking the Vimium C icon at the top-right corner of your browser window. Then it will show a popup dialog, and just click `Disable for once (X)` to make Vimium C completely disabled.
+
+The disabled status will be kept on a current tab and until the tab is closed / refreshed. As for new iframes in the tab, they will inherit status of the top frame, and keep disabled.
+
+When a page is disabled, you can also open the popup again and click `Enable for once` (or `Reset`) to re-enable Vimium C.
