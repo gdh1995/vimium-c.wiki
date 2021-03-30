@@ -27,7 +27,7 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
   * e.g. `vimium://math 2 * sin(PI / 4)` returns "`1.414213562373095`"
   * e.g. `vimium://sum 1 2 3 4` returns "`10`"
 * `copy`,`cp`: copy some text into the system clipboard
-  * e.g. `vimium://copy text-to-be-copy` copies "`text-to-be-copy`"
+  * e.g. `vimium://copy text-to-copy` copies "`text-to-copy`"
 * `copy-url`,`search-copy`,`search.copy`,`url-copy`:
   * convert text into a complete URL, "execute" it (if possible) and then copy
   * e.g. `vimium://copy-url 3` copies "`https://www.baidu.com/s?ie=utf-8&wd=3`"
