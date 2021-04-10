@@ -12,7 +12,7 @@ Since v1.88.0, Vimium supports a much more powerful `runKey` command and a speci
   * if an environment matches a current situations, then use its corresponding `keys` and the count received by `runKeys` to trigger another `map` rule
   * if no environments match, then trigger the `keys` option of `runKey` itself
 
-Here's an example of mappings, which is used to move caret on `input`, `<textarea>` or `<select>` smartly:
+Here's an example of mappings, which is used to move caret on `input`, `<textarea>` or `<select>` smartly (meaing of `<c-j:i>` can be found in [./Use-in-another-keyboard-layout](./Use-in-another-keyboard-layout)):
 ```
 env input element="input"
 env select element="select"
