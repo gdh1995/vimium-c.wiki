@@ -1,4 +1,4 @@
-Since v1.88.0, Vimium supports a much more powerful `runKey` command and a special directive of `env`, and then users may trigger different commands with a same key, on different websites or for different active elements in current page.
+Since v1.88.0, Vimium-C supports a much more powerful `runKey` command and a special directive of `env`, and then users may trigger different commands with a same key, on different websites or for different active elements in current page.
 
 * `env` is to declare a group of conditions (as an "environment"), and its syntax is `env <name> condition1="..." condition2="..."`
   * `name` can be any string if only it has no white space characters
