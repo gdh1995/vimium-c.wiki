@@ -12,7 +12,7 @@
 3. How to switch what to search in when keep Vomnibar showing?
 
 - Vomnibar (and also `v` mode in browser omnibox) uses a prefix of `":" + a letter + a space` to switch to other modes when showing
-- For example, `Vomnibar.activate` searches in all by default, and a query of "`:b foo`" will only search "`foo`" in boomkarks
+- For example, `Vomnibar.activate` searches in all by default, and a query of "`:b foo`" will only search "`foo`" in bookmarks
 - available letters can be:
   - `o`: search in all
   - `b`: only bookmarks; `h`: only history items; `t`: all tabs; `d`: only domains; `s`: only custom search engines
