@@ -183,3 +183,38 @@ mapKey ۸ 8
 mapKey ۹ 9 
 mapKey ۰ 0 
 ```
+
+## Greek Layout (new) 
+
+This has been manually created and tested ona qwerty linux laptop
+
+```vim
+mapKey ; q
+mapKey ς w
+mapKey ε e
+mapKey ρ r
+mapKey τ t
+mapKey υ y
+mapKey θ u
+mapKey ι i
+mapKey ο o
+mapKey π p
+mapKey α a
+mapKey σ s
+mapKey δ d
+mapKey φ f
+mapKey γ g
+mapKey η h
+mapKey ξ j
+mapKey κ k
+mapKey λ l
+mapKey ´ ;
+mapKey ¨ :
+mapKey ζ z
+mapKey χ x
+mapKey ψ c
+mapKey ω v
+mapKey β b
+mapKey ν n
+mapKey μ m
+```
