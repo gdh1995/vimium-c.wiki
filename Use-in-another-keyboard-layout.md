@@ -186,7 +186,7 @@ mapKey ۰ 0
 
 ## Greek Layout (new) 
 
-This has been manually created and tested ona qwerty linux laptop
+This has been manually created and tested on a qwerty linux laptop
 
 ```vim
 mapKey ; q
