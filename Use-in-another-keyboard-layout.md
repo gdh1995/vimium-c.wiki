@@ -1,6 +1,6 @@
 By default, Vimium C has a list of key mappings for English keyboard layout, and then for computer systems which are neither in English nor with an IME, Vimium C is not out-of-the-box. Therefore here's some tips about how to use Vimium C comfortably on a different keyboard layout.
 
-### “mapKey” directive
+## “mapKey” directive
 
 Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few differences (since v1.76)** compared with https://github.com/philc/vimium/wiki/Tips-and-Tricks#key-mapping . For example, for a key mapping line of `map ф a`, it will make Vimium C translate all keys with a main part of `ф` and zero or more modifier keys.
 * the main part will be changed to "`a`", an English letter which is lower-case format of "`A`"
@@ -9,13 +9,15 @@ Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few diff
   * if only `Ctrl` and `Shift` keys are being pressed, the translation result will be "`<c-s-a>`"
 
 **Before v1.80.1, This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
-**`LinkHints` mode** and **visual mode** (entered from the command "`enterVisualMode`"). And in `LinkHints` mode you may skip the whole "mapKey" rules by specifying an option `mapKey=false` when mapping a key to commands like `LinkHints.activate`.
+**`LinkHints` mode** and **visual mode** (entered from the command "`enterVisualMode`").
 
-**Since v1.80.1, this directive takes effects in all modes**, and any `mapKey=false` option won't be obeyed by Vimium C. This version also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
+**Since v1.80.1, this directive takes effects in all modes**.
 
-**Since v1.84.1, mapped long keys ending with `:i` always work in a plain insert mode**.
-* for example, `map <c-j:i> editText run="auto,forward,line"` will move caret down by a line, only in insert mode
-* not in any global insert mode of `enterInsertMode`
+### Pre-mode mapKey
+
+V1.80.1 also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
+
+### Tips
 
 There're some other usages and tips of "mapKey":
 * not only a character in one language can be mapped to one in another language, but also characters in a same language may be mapped at will
@@ -28,7 +30,7 @@ There're some other usages and tips of "mapKey":
 * If there's `mapKey <f1> <esc>`, then <kbd>F1</kbd> key can be used to exit some modes of Vimium C, just like the native <kbd>Escape</kbd>
 * The `unmapAll` directive will also cancel all previously defined "mapKey" rules
 
-### Map a keyboard layout to English
+## Map a keyboard layout to English
 
 With the help of "mapKey", now it's possible to make Vimium C ignore difference among several keyboard layouts. So you just need to map all keys in your keyboard layout to the corresponding English ones. Some relations may be found on https://en.wikipedia.org/wiki/Keyboard_layout and http://xahlee.info/kbd/keyboard_layout_keybinding.html , though you may need to verify all web information by yourself.
 
@@ -92,7 +94,7 @@ mapKey , ?
 
 The line of "`# <space> after \`" is to solve a bug before Vimium C v1.76.2, which is about the line connector character "`\`". Since Vimium C v1.76.2 you may write `mapKey ё \\` (two "`\`" characters before a line feeding character) to map "`ё`" to "`\`".
 
-## Persian (Standard) layout
+### Persian (Standard) layout
 
 This layout was manually created on a Macbook Pro 2016.
 
@@ -184,7 +186,7 @@ mapKey ۹ 9
 mapKey ۰ 0 
 ```
 
-## Greek Layout (new) 
+### Greek Layout (new) 
 
 This has been manually created and tested on a qwerty linux laptop
 
