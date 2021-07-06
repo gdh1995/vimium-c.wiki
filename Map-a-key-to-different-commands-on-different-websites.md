@@ -14,7 +14,7 @@ Since v1.88.0, Vimium-C supports a much more powerful `runKey` command and a spe
 * `keys` should be a valid "key sequence" like `f`, `gF`, `[[`, `<a-c>` and `<v-j:i>`, or it can be a list of key sequences
   * if a `keys` is only a string and has no space characters, then Vimium C will execute a new key sequence of `repeating count of "runKey" + "keys"`
   * if there're spaces in a `keys` string, or `keys` is an array of string, then use repeating count of `runKey` to select an item of it
-    * if the absolute repeating count is too large, then show an error and stop
+    * if the absolute value of repeating count is too large, then show an error and stop
 
 Here's an example of mappings, which is used to move caret on `input`, `<textarea>` or `<select>` smartly (meaing of `<c-j:i>` can be found in [./Use-in-another-keyboard-layout](./Use-in-another-keyboard-layout)):
 ```
