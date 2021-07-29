@@ -13,15 +13,16 @@ The 3 above are able to satisfy most needs to switch Vimium C statuses.
 
 ### How to toggle "pass keys"
 
-**For example**: `map <f7> openUrl url="vimium://status\u0020toggle\u0020^\u0020<f7>"` in key mappings
+**For example**: `map <f7> openUrl url="vimium://status/toggle/^\u0020<f7>"` in key mappings
 
 **Explain**:
 * `openUrl` means to execute specified URL / URLs, and following `url=` is a JSON-encoded URL
-* the url above is `vimium://status toggle ^ <f7>` (each `\u0020` means a space character)
+* the url above can also be written as `vimium://status toggle ^ <f7>` (replace some `/` with `\u0020`, a space character)
 * `vimium://status` means to switch / setup working status of Vimium C for a current tab
 * `toggle` means to switch among `enabled`, `disabled` and `reset`
 * `^ <f7>` means that, when a next status is `disabled`, Vimium C will still hook `<f7>` and trigger commands.
-  * you may also write multiple keys here, like `^ <f7> <f8> <c-i>`
+  * you may also write multiple keys here, like `^ <f7> <f8> <c-i>` (joined using `\u0020`
+* for a URL of `vimium://status/toggle/silent/[...keys]`, it will not show HUD on changing status
 
 **Expected effect**: you can press <kbd>\<f7></kbd> and then Vimium C will turn off on a current tab; while a second <kbd>\<f7></kbd> will re-enable Vimium C.
 
