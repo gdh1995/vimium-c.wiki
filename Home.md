@@ -13,6 +13,7 @@ Common questions:
 Advanced usages:
 * How to [map a key to different commands on different websites](Map-a-key-to-different-commands-on-different-websites) (or other conditions)
 * How to [write advanced search engine rules](Search-engine-rules)
+* How to [map a key to run a sequence (tree) of commands](Auto-run-a-tree-of-commands)
 * How to [inject Vimium C into other extensions](Inject-into-other-extensions)
 * How to [disable and re-enable it using a same hotkey](Enable-or-Disable-all-frames-by-a-shortcut)
 * How to [... on Vomnibar](How-to-...-on-Vomnibar)
