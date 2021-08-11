@@ -12,14 +12,14 @@ The basic syntax is:
   * it can be `count prefix + mapped key sequence`, or a name of available commands
   * when it means a mapped key, its key name can only include English letters and numbers.
     * for example, `3<c-f1>` will work as expected, but `<c-=>` is invalid and causes an error tip when running
-    * when it means `<v-...>`, then `<v-` and `>` can be skipped
+    * when it means `<v-...>`, then `<v-` and `>` can be omitted
   * if it include `$c` or `%c`, then its count will be multipled by the count prefix of `runKey`
 * a list node may include any number of child nodes
-  * `+` is used to join its children, and it can be skipped if there's no ambiguity
+  * `+` is used to join its children, and it can be omitted if there's no ambiguity
   * for example, `3f1c` means to run `<v-f1c>` by 3 times; while `3f%cf` means `3f` and `%cf`
 * a branching node means `if ... then ... else ...`
   * it syntax is `<condition> ["?" <then-branch>] [":" <else-branch>]`
-  * either `?` or `:` can be skipped, so both `(a?)` and `(b:2c)` will work
+  * either `?` or `:` can be omitted, so both `(a?)` and `(b:2c)` will work
 * to specify priorities, use `(` and `)` to join some nodes into a list (node)
 
 The running logic is:
