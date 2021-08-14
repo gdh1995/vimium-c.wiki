@@ -7,8 +7,8 @@ and magically replace them with different text (and even increased/decreased num
 Every line means a substitution rule, if only it starts with `A-Z`, `a-z` or non-ASCII characters.
 A basic pattern is just like the `s` command in `sed` scripts: `keys/regexp/replacement/flags[,actions...]`.
 
-* a `keys` prefix includes 1~6 characters of `a-z` (ignoring cases) and non-ASCII letters,
-  and it means 1~6 aliases of a rule. A special rule is, an `s` character means both `c` and `p`
+* a `keys` prefix includes 1\~6 characters of `a-z` (ignoring cases) and non-ASCII letters,
+  and it means 1\~6 aliases of a rule. A special rule is, an `s` character means both `c` and `p`
 * the `/` character may be uniformly replaced by any other single ASCII character
   which doesn't match `/[\x00-\x20A-Za-z\x7f]/`.
   And, just like `/` in `sed` scripts, the `/` character (or whatever other character is used in its stead)
