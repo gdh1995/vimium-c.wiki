@@ -49,3 +49,25 @@ map i runKey keys="focusInput?:(mainFrame:W+150wait)%cfocusInput" \
 ```
 
 In the mapping above, `150wait` means to wait for 150 milliseconds, which allows page scripts to update UI state.
+
+### Run a key after a command
+
+There's a simpler way to run another key or command after one command: use `$then` and `$else` options since v1.92.
+
+Most commands support 3 options of `$then: string`, `$else: string` and `$retry: number`.
+* If such a command succeeds, then it triggers the mapped key or command name in `$then`;
+  otherwise it triggers `$else`.
+* By default, such a key mapping chain can include up to 7 commands (1 head and 6 following)
+* If you want to allow a longer chain, use `$retry` to specify a longer number
+  * if `$retry` is in `7 ~ 20`, then it's treated as `6`; if it's negative, then use its absolute number
+
+For example,
+```
+map i scrollToTop $then="focusInput" $else="<v-m>"
+map <v-m> mainFrame $then="focusInput"
+```
+means:
+
+* find an scrollable element and scroll to top
+* if something is scrolled, then run `focusInput`
+* otherwise, focus the main (top) frame and then run `focusInput`
