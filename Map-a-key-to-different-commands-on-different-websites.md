@@ -10,24 +10,27 @@ Since v1.88.0, Vimium-C supports a much more powerful `runKey` command and a spe
   * the value of `element` can be a join of tagName, className and ID, following the syntax of CSS selectors
   * `fullscreen` can be a boolean value, and it only checks fullscreen status caused by JavaScript code, but not status from browser's shortcuts like <kbd>F11</kbd>
 * then `runKey` mainly has two options: `expect` and `keys`
-  * `expect` can be a dict mapping environment names to keys, an array of `{"env":"...","keys":"..."}`,
+  * `expect` can be a dict mapping environment names to keys, an array of `{"env":"...","keys":"...","options"?:{...}}`,
     or a string of `envName1: keySequences1; env2: keys2` (before v1.92.0, replace `;` with `,`)
+  * since v1.92, `expect` can also be a list of triplets including `env`, `keys` and optional `options`
   * if an environment matches a current situations, then use its corresponding `keys` and the count received by `runKeys` to trigger another `map` rule
-  * if no environments match, then trigger the `keys` option of `runKey` itself
+  * if no environments match, then trigger the `keys` and `options` parameters of `runKey` itself
 * `keys` should be a valid "key sequence" like `f`, `gF`, `[[`, `<a-c>` and `<v-j:i>`, or it can be a list of key sequences
   * if a `keys` is only a string and has no space characters, then Vimium C will execute a new key sequence of `repeating count of "runKey" + keys`
   * if there're spaces in a `keys` string, or `keys` is an array of string, then use repeating count of `runKey` to select an item of it
     * if the absolute value of repeating count is too large, then show an error and stop
   * since v1.92.0, the delimiter of keys can also be `,`
 * `keys` can also be [a tree of key sequences, supporting `if-then-else` structures](./Auto-run-a-tree-of-commands)
+* if `runKey` has no `options`, then all parameters whose names match ``` `o.${string}` ``` will be collected as its `options` parameter
 
 Here's an example of mappings, which is used to move caret on `input`, `<textarea>` or `<select>` smartly (meaing of `<c-j:i>` can be found in [./Use-in-another-keyboard-layout](./Use-in-another-keyboard-layout)):
 ```
+# some syntax work since v1.92.0
+
 env input element="input"
 env select element="select"
 # env textarea element="textarea"
 
-# since v1.92.0
 map <c-j:i> runKey expect={"input":"<v-j1>","select":{"keys":"<v-j2>",options:{}}} keys="<v-j0>"
 map <c-k:i> runKey expect=[{"env":"input","keys":"<v-k1>"},{"env":"select","keys":"<v-k2>",options:{}}] keys="<v-k0>"
 # map <c-h:i> runKey expect="input:<v-h1>;select:<v-h2>,<v-h2_2>" keys="<v-k0>"
@@ -49,6 +52,11 @@ env hn host="https://news.ycombinator.com/"
 map F runKey expect={"hn":"<v-fhn>"} keys="<v-fd>"
 map <v-fd> LinkHints.activateModeToOpenInNewTab
 map <v-fhn> LinkHints.activateModeToOpenInNewTab match=".storylink"
+
+env cBm host=":chrome://bookmarks/"
+
+map f runKey expect=[["cBm","<v-f>",{"clickable":"[role=treeitem]"}]] keys="<v-f>"
+map <v-f> LinkHints.activate
 ```
 
 This highlights only the actual external links on the Hacker News frontpage that can be opened in a new tab. You could do the same for `f`, however, if you leave that as it is, you can still use it to highlight the links to comment pages (and perhaps toggle to open them in a new tab using `Ctrl` in highlight mode).
