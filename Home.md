@@ -5,7 +5,7 @@ Most commands are just like Vimium's (https://github.com/philc/vimium/wiki).
 Common questions:
 * How to [use another extension as Chrome's new tab](Use-another-extension-as-the-New-Tab)
 * How to [use keyboard shortcuts if my system language is not English](Use-in-another-keyboard-layout) or map key A to key B by some conditions
-* How to [map Option-composed keys on macOS](https://github.com/gdh1995/vimium-c/wiki/Map-the-keys-composed-with-Option)
+* How to [map Option-composed keys on macOS](Map-the-keys-composed-with-Option)
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)
 * How to [trigger commands in an input box or on browsers' priviledged tabs](Trigger-commands-in-an-input-box)
 * How to [style the UI of Vimium C using Custom CSS](Style-the-UI-of-Vimium-C-using-Custom-CSS)
@@ -14,11 +14,14 @@ Advanced usages:
 * How to [map a key to different commands on different websites](Map-a-key-to-different-commands-on-different-websites) (or other conditions)
 * How to [write advanced search engine rules](Search-engine-rules)
 * How to [map a key to run a sequence (tree) of commands](Auto-run-a-tree-of-commands)
+* How to [substitute URLs and text during executing commands](Substitute-URLs-and-text-during-commands)
 * How to [inject Vimium C into other extensions](Inject-into-other-extensions)
 * How to [disable and re-enable it using a same hotkey](Enable-or-Disable-all-frames-by-a-shortcut)
 * How to [... on Vomnibar](How-to-...-on-Vomnibar)
+* Tricks in [`vimium://***` URLs](Vimium-inner-URLs)
 
 Misc:
 * [List of all commands](List-of-all-commands)
+* [How to test a Zip package](Test-a-zip-package)
 * [Known issues on previous and latest versions of Chrome](Known-issues-on-various-versions-of-Chrome)
 * [Donation list | 捐赠列表](Donation-List)
