@@ -34,8 +34,8 @@ The running logic is:
   * it returns the result of its selected branch
 
 To assign shared options, there're 2 ways:
-1. add `options={key1:val1,key2:val2}` to a `runKey` mapping
-2. add `"o."` prefix to option items, such as `o.key1=val1 o.key2=val2`
+1. add `options={"key1":"val1","key2":"val2"}` to a `runKey` mapping
+2. add `"o."` prefix to option items, such as `o.key1="val1" o.key2="val2"`
 
 ### Example
 
