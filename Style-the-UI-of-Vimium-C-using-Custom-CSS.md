@@ -52,3 +52,17 @@ I haven't found a way to change the white color, while fortunately there's a wor
 ```
 
 This idea is from Koolstr ([#111 (comment)](https://github.com/gdh1995/vimium-c/issues/111#issuecomment-583569154)).
+
+## Vomnibar size
+
+When you change width or height of Vomnibar elements, like `#bar` or `.item`, you also need to update the `sizes` field of `Vomnibar settings` on Vimium C Options.
+
+`Vomnibar settings: sizes` includes 4 numbers:
+* height when no suggestion items (including box shadow)
+* extra height when there're some suggestions (exclude items themselves)
+* basic height of a normal suggestion item
+* width of Vomnibar panel (percentage of window width), which only exists since v1.92.4
+
+For example, if there're `N` suggestion items, then Vomnibar's final height is "`sizes[0] + sizes[1] + sizes[2] * N` if `N > 0` else `sizes[0]`".
+
+
