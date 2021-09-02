@@ -39,7 +39,7 @@ And then, if you don't want an enabled status before switching to disabled, then
 
 ### A 2-step way using the popup dialog
 
-When you happen to want disable Vimium C for a while, you can turn off it by clicking the Vimium C icon at the top-right corner of your browser window. Then it will show a popup dialog, and just click `Disable for once (X)` to make Vimium C completely disabled.
+When you happen to want to disable Vimium C for a while, you can turn off it by clicking the Vimium C icon at the top-right corner of your browser window. Then it will show a popup dialog, and just click `Disable for once (X)` to make Vimium C completely disabled.
 
 The disabled status will be kept on a current tab and until the tab is closed / refreshed. As for new iframes in the tab, they will inherit status of the top frame, and keep disabled.
 
