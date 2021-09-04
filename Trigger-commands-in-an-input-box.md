@@ -1,5 +1,6 @@
 If a user wants to keep Vimium C's commands usable even when an input box is focused, here's some advices:
 
+### Trigger commands of Vimium C
 
 * <a name="escape"></a><a name="blur"></a>
   press <kbd>Esc</kbd> or <kbd>Ctrl+[</kbd> to "blur" input boxes and then Vimium C will go back to normal mode and consume following keys
@@ -23,3 +24,14 @@ If a user wants to keep Vimium C's commands usable even when an input box is foc
   * but they do not work in any global insert mode of `enterInsertMode`
 * <a name="v-prefix"></a>
   long keys starting with `v-` always work in a plain insert mode, since v1.92.0
+
+### On `<esc>` not blur but trigger a page's `Escape`
+
+<a name="trigger-esc"></a>Here's an example to simulate a pair of `Escape` keyboard events to trigger actions of a page itself and other extensions:
+```
+mapKey <c-]> <v-esc_pair>
+map <v-esc_pair> runKey keys="+esc-esc"
+map <v-esc> dispatchEvent type="keydown" code="Escape" key="Escape" keyCode=27
+```
+
+This method requires the command `dispatchEvent`, which is available since v1.92.4 .
