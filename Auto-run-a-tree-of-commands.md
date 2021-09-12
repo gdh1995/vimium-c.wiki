@@ -37,6 +37,10 @@ To assign shared options, there're 2 ways:
 1. add `options={"key1":"val1","key2":"val2"}` to a `runKey` mapping
 2. add `"o."` prefix to option items, such as `o.key1="val1" o.key2="val2"`
 
+#### short syntax
+
+Since v1.93.0, `map aaa runKey keys="bbb"` can be simplified into `run aaa bbb`.
+
 ### Example
 
 To focus an input in a current frame, and when it fails, go to the top frame / scroll to top and then find an input again,
@@ -71,3 +75,14 @@ means:
 * find an scrollable element and scroll to top
 * if something is scrolled, then run `focusInput`
 * otherwise, focus the main (top) frame and then run `focusInput`
+
+#### Open Vomnibar after creating a new tab
+
+There're multiple ways to do so:
+```
+# every line should work independently, with pre-defined mapping from `o` to `Vomnibar.activate`
+map t createTab $then="Vomnibar.activate"
+map t createTab $then="o"
+map t runKey keys="createTab+Vomnibar.activate" # since v1.93.0
+shortcut createTab $then="o"
+```
