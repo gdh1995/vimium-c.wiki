@@ -37,7 +37,7 @@ To assign shared options, there're 2 ways:
 1. add `options={"key1":"val1","key2":"val2"}` to a `runKey` mapping
 2. add `"o."` prefix to option items, such as `o.key1="val1" o.key2="val2"`
 
-#### short syntax
+#### Short syntax
 
 Since v1.93.0, `map aaa runKey keys="bbb"` can be simplified into `run aaa bbb`.
 
