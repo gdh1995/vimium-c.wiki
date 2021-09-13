@@ -13,7 +13,7 @@ So you may need to trigger `LinkHints` with
 
 ### 中文版
 
-<a name="zh"></a>Comment: this section is just translation of all the above into Chinese.
+<a name="zh"></a>注意: 以下中文版翻译自上方英语原文。
 
 `LinkHints` 系列命令支持一些参数来筛选、添加要提示的元素，不过需要懂些 CSS 知识。
 
