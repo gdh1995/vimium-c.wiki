@@ -13,7 +13,9 @@ So you may need to trigger `LinkHints` with
 
 ### 中文版
 
-<a name="zh"></a>注意: 以下中文版翻译自上方英语原文。
+<a name="zh"></a>
+> Comment: _this section is just translation of all the above into Chinese._
+> <br>提示: 本小节和上一节内容相同，仅为翻译。
 
 `LinkHints` 系列命令支持一些参数来筛选、添加要提示的元素，不过需要懂些 CSS 知识。
 
@@ -28,8 +30,10 @@ So you may need to trigger `LinkHints` with
   [此处（英文）](Map-a-key-to-different-commands-on-different-websites)
   来为不同网站设置不同的 `LinkHints` 命令参数。
 
-### Knowledge of CSS Selector
+### Knowledge of CSS Selector / CSS 选择器相关知识
 
 Introduction: https://www.w3schools.com/css/css_selectors.asp
+
 Introduction and document: https://developer.mozilla.org/en-US/docs/Glossary/CSS_Selector
+
 中文介绍（Document in Chinese）： https://developer.mozilla.org/zh-CN/docs/Glossary/CSS_Selector
