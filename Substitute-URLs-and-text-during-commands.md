@@ -9,6 +9,8 @@ A basic pattern is just like the `s` command in `sed` scripts: `keys/regexp/repl
 
 * a `keys` prefix includes 1\~6 characters of `a-z` (ignoring cases) and non-ASCII letters,
   and it means 1\~6 aliases of a rule. A special rule is, an `s` character means both `c` and `p`
+  * since v1.93, `keys` may includes `0-9` and `_`
+  * some commands of Vimium C will only use `a-z` as its default sed keys, so all others are customizable
 * the `/` character may be uniformly replaced by any other single ASCII character
   which doesn't match `/[\x00-\x20A-Za-z\x7f]/`.
   And, just like `/` in `sed` scripts, the `/` character (or whatever other character is used in its stead)
