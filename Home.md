@@ -8,7 +8,7 @@ Common questions:
 * How to [use keyboard shortcuts if my system language is not English](Use-in-another-keyboard-layout) or map key A to key B by some conditions
 * How to [map Option-composed keys on macOS](Map-the-keys-composed-with-Option)
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)
-* How to [trigger commands in an input box or on browsers' priviledged tabs](Trigger-commands-in-an-input-box)
+* How to [trigger commands in an input box, on a loading page or on browsers' priviledged tabs](Trigger-commands-in-an-input-box)
 * How to [style the UI of Vimium C using Custom CSS](Style-the-UI-of-Vimium-C-using-Custom-CSS)
 
 Advanced usages:
