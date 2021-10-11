@@ -19,6 +19,7 @@ Since v1.88.0, Vimium-C supports a much more powerful `runKey` command and a spe
   * if a `keys` is only a string and has no space characters, then Vimium C will execute a new key sequence of `repeating count of "runKey" + keys`
   * if there're spaces in a `keys` string, or `keys` is an array of string, then use repeating count of `runKey` to select an item of it
     * if the absolute value of repeating count is too large, then show an error and stop
+    * if the repeating count is negative, then do finding backwards
   * since v1.92.0, the delimiter of keys can also be `,`
 * `keys` can also be [a tree of key sequences, supporting `if-then-else` structures](./Auto-run-a-tree-of-commands)
 * if `runKey` has no `options`, then all parameters whose names match ``` `o.${string}` ``` will be collected as its `options` parameter
