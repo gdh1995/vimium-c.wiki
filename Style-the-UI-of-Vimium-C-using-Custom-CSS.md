@@ -49,6 +49,8 @@ I haven't found a way to change the white color, while fortunately there's a wor
 ``` css
 .LH, .D>.LH { background: green; }
 .LH { border: /*!DPI*/ 1px solid lightgreen; }
+/* #omni */
+.s { background-color: #d8e3f3; }
 ```
 
 This idea is from Koolstr ([#111 (comment)](https://github.com/gdh1995/vimium-c/issues/111#issuecomment-583569154)).
