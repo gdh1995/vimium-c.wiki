@@ -10,6 +10,7 @@ Common questions:
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)
 * How to [trigger commands in an input box, on a loading page or on browsers' priviledged tabs](Trigger-commands-in-an-input-box)
 * How to [style the UI of Vimium C using Custom CSS](Style-the-UI-of-Vimium-C-using-Custom-CSS)
+  or [fix colors in Chrome with #force-dark-mode](Style-the-UI-of-Vimium-C-using-Custom-CSS#work-with-enable-force-dark)
 
 Advanced usages:
 * How to [map a key to different commands on different websites](Map-a-key-to-different-commands-on-different-websites) (or other conditions)
