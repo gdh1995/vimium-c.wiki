@@ -11,6 +11,24 @@ Vimium C supports command URLs for switching exclusion keys dynamically, exclusi
 
 The 3 above are able to satisfy most needs to switch Vimium C statuses.
 
+### Explain 3 statuses
+
+On a page, Vimium C can be in one of 3 working statuses:
+1. `enabled`: all key mappings can be triggered, and no pass keys are bound to the page
+2. `partially disabled`: in normal mode, only a limited list of keys can work as the first key to trigger commands or other actions
+    * if there has been a prefix key, like a number or `g` in the default mappings, then following keys won't be limited by `pass keys`
+3. `disabled`: no key (even `<esc>`) can work in a normal mode, unless you have used `vimium://status` to force a small allow list
+
+The `disabled` status has some extra effects:
+* if a page has been disabled by rules in the exclusion table when it loads,
+  then Vimium C will uninstall its listeners on keyboard and document events,
+  so a page can run as fast as there's no Vimium C on it
+* if this status is entered from `vimium://status`, then it may has a small allow list,
+  in order to allow users to trigger an allowed key to make Vimium C switch into another status
+
+Normally, different frames in a same tab may have different statuses,
+but a forced status entered from `vimium://status` will make all frames share a same status (and pass keys).
+
 ### How to toggle "pass keys"
 
 **For example**: `map <f7> openUrl url="vimium://status/toggle/^\u0020<f7>"` in key mappings
