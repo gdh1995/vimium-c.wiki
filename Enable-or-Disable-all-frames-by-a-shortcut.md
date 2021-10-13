@@ -17,7 +17,7 @@ On a page, Vimium C can be in one of 3 working statuses:
 1. `enabled`: all key mappings can be triggered, and no pass keys are bound to the page
 2. `partially disabled`: in normal mode, only a limited list of keys can work as the first key to trigger commands or other actions
     * if there has been a prefix key, like a number or `g` in the default mappings, then following keys won't be limited by `pass keys`
-3. `disabled`: no key (even `<esc>`) can work in a normal mode, unless you have used `vimium://status` to force a small allow list
+3. `disabled`: no keys (even `<esc>`) can work in a normal mode, unless you have used `vimium://status` to force a small allow list
 
 The `disabled` status has some extra effects:
 * if a page has been disabled by rules in the exclusion table when it loads,
