@@ -20,9 +20,9 @@ On a page, Vimium C can be in one of 3 working statuses:
 3. `disabled`: no keys (even `<esc>`) can work in a normal mode, unless you have used `vimium://status` to force a small allow list
 
 The `disabled` status has some extra effects:
-* if a page has been disabled by rules in the exclusion table when it loads,
-  then Vimium C will uninstall its listeners on keyboard and document events,
-  so a page can run as fast as there's no Vimium C on it
+* if a page has been disabled when it loads (by the `Excluded URLs and keys` table),
+  then Vimium C will uninstall its listeners on keyboard and document events
+  * so a page will run almost as fast as there's no Vimium C on it
 * if this status is entered from `vimium://status`, then it may has a small allow list,
   in order to allow users to trigger an allowed key to make Vimium C switch into another status
 
