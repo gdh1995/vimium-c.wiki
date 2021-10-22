@@ -10,7 +10,7 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
 ## Page URLs
 
 * `newtab`: open the "New tab URL" on Vimium C Options page
-* `options`,`settings`: open Vimium C Options page
+* `options`,`settings`, `profile` since v1.93.2: open Vimium C Options page
 * `blank`: open a safe blank webpage which supports Vimium C
 * `show`: open a special Vimium C page to display images and text
   * it use https://github.com/fengyuanchen/viewerjs to support zooming and rotation
@@ -47,6 +47,10 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
 * `status`,`state`: change Vimium C's working status on the current tab
   * have 4 sub-commands: `toggle`, `disable`, `enable` and `reset`
   * e.g. `vimium://status enable` enables Vimium C and ignores any exclusion rules
+  * see [How to disable and re-enable it using a same hotkey][Enable-or-Disable-all-frames-by-a-shortcut] for details
+* `run` (since v1.93): followed by a command tree, which is just like an item in `runKey`'s `keys`, and Vimium C will execute it
+  * you may write a very long command tree, with complex parameters, and save it in your bookmark (let's name it `v:cmd1`),
+    then `map xxx openBookmark title="v:cmd1" will run the given tree, so `Custom key mappings` can keep short
 
 ## vimium://parse
 
