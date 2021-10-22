@@ -50,7 +50,7 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
   * see [How to disable and re-enable it using a same hotkey][Enable-or-Disable-all-frames-by-a-shortcut] for details
 * `run` (since v1.93): followed by a command tree, which is just like an item in `runKey`'s `keys`, and Vimium C will execute it
   * you may write a very long command tree, with complex parameters, and save it in your bookmark manager (let's name it `v:cmd1`)
-  * then `map xxx openBookmark title="v:cmd1" will run the given tree, so `Custom key mappings` can keep short
+  * then `map xxx openBookmark title="v:cmd1"` will run the given tree, so `Custom key mappings` can keep short
 
 ## vimium://parse
 
