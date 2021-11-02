@@ -52,7 +52,7 @@ env hn host="https://news.ycombinator.com/"
 
 map F runKey expect={"hn":"<v-fhn>"} keys="<v-fd>"
 map <v-fd> LinkHints.activateModeToOpenInNewTab
-map <v-fhn> LinkHints.activateModeToOpenInNewTab match=".storylink"
+map <v-fhn> LinkHints.activateModeToOpenInNewTab match=".titlelink"
 
 env cBm host=":chrome://bookmarks/"
 
