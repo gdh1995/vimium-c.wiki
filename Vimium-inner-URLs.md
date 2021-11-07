@@ -35,6 +35,10 @@ Some inner URLs will be translated into a new URL, and some others can make Vimi
 * `url`,`u`,`search`: convert text (with / without a keyword) into a complete URL
   * `vimium://url g vimium c` returns "`https://www.google.com.hk/search?ie=utf-8&q=vimium+c`"
   * `vimium://url hello` returns "`https://www.baidu.com/s?ie=utf-8&wd=hello`" (if baidu is the default search engine)
+* `urls` (since v1.95): convert query words into several URLs and then open them
+  * the syntax is `vimium://urls/b|g|w:query words`, and `|` can be replaced with the space character (U+0020)
+  * query words should be appended "as is" after `:`
+  * when `|` is used to split keywords, `:` can be replaced with the space character
 * `parse`,`decode`:
   * smartly parse what you're searching and re-search with a new search engine
 * `paste`:

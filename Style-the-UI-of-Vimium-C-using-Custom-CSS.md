@@ -12,10 +12,13 @@ Make sure you have the following structure by placing CSS comments depending on 
 [ Rules for the Vomnibar go here. ]
 
 /* #find */
-[ Rules for the FindBar go here. ]
+[ Rules for the FindBar (inside the iframe) go here. ]
 
 /* #find:host */
 [ Rules _for web pages while only enabled when there's a FindMode_ go here. ]
+
+/* #find:selection */
+[ When Vimium C executes find and there's at least one match, this can be used to change styles of the selection area ]
 ```
 
 ## Finding element classes and ids
