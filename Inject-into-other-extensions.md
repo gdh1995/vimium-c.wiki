@@ -32,7 +32,7 @@ So here's a tutorial about how to create such an extension
 4. the CSP rule above is required since Chrome 56, or external scripts wouldn't run on injected extensions
 5. delete a line looking like `"key": "...",` (to avoid ID conflicts with the original extension)
 6. save `manifest.json`
-7. delete the folder `_metadata` because now the folder cann't pass Chrome's file content verification
+7. delete the folder `_metadata` because now the modified project can't pass Chrome's file content verification
 
 ## Load the modified extension and enable injection
 1. open `chrome://extension`, and click the switcher of "`Developer mode`" (in Chinese, it's "开发者模式")
