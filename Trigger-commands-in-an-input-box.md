@@ -18,6 +18,7 @@ If a user wants to keep Vimium C's commands usable even when an input box is foc
   * command shortcuts configured here are always usable
   * if the command you want is not in the list, you may setup "User Customized" 1 and 2, and add something like `shortcut userCustomized1 command="goBack"` into "Custom key mappings" on Vimium C Options page
   * if the 2 placeholders are not enough, there's an assistant extension named [Shortcut Forwarding Tool](https://chrome.google.com/webstore/detail/shortcut-forwarding-tool/clnalilglegcjmlgenoppklmfppddien) to let you setup more.
+  * on Firefox, please visit `about:addons` manually, click the `settings` icon button and click `Manage Extension Shortcuts`
 * <a name="insert-mode"></a><a name="mapkey"></a>
   long keys ending with `:i` also work in a plain insert mode, since v1.84.1
   * for example, `map <c-j:i> editText run="auto,forward,line"` will move caret down by a line, only in insert mode
