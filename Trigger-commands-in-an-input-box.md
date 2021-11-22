@@ -14,8 +14,8 @@ If a user wants to keep Vimium C's commands usable even when an input box is foc
   * But `map <f8>f LinkHints.activate` can not be triggered in a default insert mode, because the second key, `f`, is not in F1~F12
     * if press `<f8>` and then `f`, then `<f8>` will be consumed by Vimium C, and `f` will be passed through to a input box itself.
 * <a name="shortcut"></a><a name="shortcuts"></a><a name="global-shortcuts"></a>
-  configure global shortcuts on `chrome://extensions/shortcuts`
-  * command shortcuts configured here are always usable
+  configure global shortcuts on `chrome://extensions/shortcuts` or `about:addons` (Firefox)
+  * command shortcuts configured here are always usable, unless some of browser's built-in shortcuts have higher priorities.
   * if the command you want is not in the list, you may setup "User Customized" 1 and 2, and add something like `shortcut userCustomized1 command="goBack"` into "Custom key mappings" on Vimium C Options page
   * if the 2 placeholders are not enough, there's an assistant extension named [Shortcut Forwarding Tool](https://chrome.google.com/webstore/detail/shortcut-forwarding-tool/clnalilglegcjmlgenoppklmfppddien) to let you setup more.
   * on Firefox, please visit `about:addons` manually, click the `settings` icon button and click `Manage Extension Shortcuts`
