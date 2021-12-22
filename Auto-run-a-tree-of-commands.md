@@ -9,11 +9,12 @@ The basic syntax is:
 
 * there're 3 types of node in a tree: key node, list node and branching node
 * a key node means a single mapped command.
-  * it can be `count prefix + mapped key sequence`, or a name of available commands
+  * it can be `count prefix + mapped key sequence`, or one of available command names
   * when it means a mapped key, its key name can only include English letters and numbers.
     * for example, `3<c-f1>` will work as expected, but `<c-=>` is invalid and causes an error tip when running
+      * since v1.96, this limit has been removed
     * when it means `<v-...>`, then `<v-` and `>` can be omitted
-  * if it include `$c` or `%c`, then its count will be multipled by the count prefix of `runKey`
+  * if it include `$c` or `%c`, then its count will be multipled by the count prefix of `runKey`, like `$c3g0`
   * since v1.93, it may have a suffix of `#key=url-encoded-val&key2=val2` as inline options
 * a list node may include any number of child nodes
   * `+` is used to join its children, and it can be omitted if there's no ambiguity
