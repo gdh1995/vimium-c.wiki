@@ -32,7 +32,8 @@ Here're some issues still existing on the master branch, which are mostly caused
 
 ### On macOS
 
-- https://bugs.chromium.org/p/chromium/issues/detail?id=1275011 : wrong keys with Chinese IME, [#526](https://github.com/gdh1995/vimium-c/issues/526))
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1282945 : wrong keys with Chinese IME, [#526](https://github.com/gdh1995/vimium-c/issues/526))
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1275011 : wrong keys with Chinese IME (English mode)
 
 ### For Manifest V3
 
