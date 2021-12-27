@@ -25,5 +25,21 @@ Here're some issues still existing on the master branch, which are mostly caused
 * *Before ver 72*, Chrome doesn't provide any method to detect how many navigation historys a page has,
   so "a large number" + "key for `goBack` / `goForward`" may fail silently.
 * *When ver 83 (also 80 and 81 if `#cross-origin-isolation`)*, Chrome breaks Vomnibar on pages with a HTTP header of `Cross-Origin-Resource-Policy: cross-origin`.
-* Currently, both [Chrome](https://bugs.chromium.org/p/chromium/issues/detail?id=968651) and [Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1561546) won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
+* Currently, both [Chrome](https://bugs.chromium.org/p/chromium/issues/detail?id=968651) ~~and [Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1561546)~~ won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
   so Vimium C can not respond on such system settings changes at once, and has to recheck them every minute.
+* *When ver 92, 93 and 94*, Chrome on Linux (but not Chromium itself) passes wrong `KeyboardEvent` info to pages and extensions,
+  if the keyboard layout is not QWERTY-English. This makes Vimium C runs unexpected commands and can not be fixed.
+
+### On macOS
+
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1275011 : wrong keys with Chinese IME, [#526](https://github.com/gdh1995/vimium-c/issues/526))
+
+### For Manifest V3
+
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1152255 : no persistent background worker
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1160302 : no clipboard access
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1282890 : no injection into other extensions
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1219825 : no vomnibar on pages of rare protocols
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1054624 : no dynamic JS; maybe there's a work around
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1173354 : no WASM; affect a future feature of naming hints by PinYin
+- https://bugs.chromium.org/p/chromium/issues/detail?id=1198822 : slow speed when start and higher CPU cost
