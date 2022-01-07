@@ -36,3 +36,7 @@ map <v-esc> dispatchEvent type="keydown" code="Escape" key="Escape" keyCod
 ```
 
 This method requires the command `dispatchEvent`, which is available since v1.92.4 .
+
+### On `<esc>`, not only blur but also trigger a page's `Escape`
+
+<a name="pass-esc"></a>Since v1.96.0, Vimium C has supported `Compatibility of Escape`, and you may specify a list of CSS selectors to make Vimium C pass <kbd>Escape</kbd> keys to pages when it blurs a target input element.
