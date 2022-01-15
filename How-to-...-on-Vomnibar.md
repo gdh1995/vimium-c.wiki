@@ -22,4 +22,4 @@
 
 4. How to change concrete styles of Vomnibar?
 
-- Please see the page of [How to style the UI of Vimium C using Custom CSS](Style-the-UI-of-Vimium-C-using-Custom-CSS).
+- Please see the page of [How to style the UI of Vimium C using custom CSS](Style-the-UI-of-Vimium-C-using-custom-CSS).

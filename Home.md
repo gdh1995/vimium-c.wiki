@@ -10,8 +10,8 @@ Common questions:
 * How to [map Option-composed keys on macOS](Map-the-keys-composed-with-Option)
 * What are [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)
 * How to [trigger commands in an input box, on a loading page or on browsers' priviledged tabs](Trigger-commands-in-an-input-box)
-* How to [style the UI of Vimium C using Custom CSS](Style-the-UI-of-Vimium-C-using-Custom-CSS)
-  or [fix colors in Chrome with #force-dark-mode](Style-the-UI-of-Vimium-C-using-Custom-CSS#work-with-enable-force-dark)
+* How to [style the UI of Vimium C using custom CSS](Style-the-UI-of-Vimium-C-using-custom-CSS)
+  or [fix colors in Chrome with #force-dark-mode](Style-the-UI-of-Vimium-C-using-custom-CSS#work-with-enable-force-dark)
 
 Advanced usages:
 * How to [map a key to different commands on different websites](Map-a-key-to-different-commands-on-different-websites) (or other conditions)
@@ -25,6 +25,7 @@ Advanced usages:
 
 Misc:
 * [List of all commands](List-of-all-commands)
-* [How to test a Zip package](Test-a-zip-package)
+* How to [show all marks](Show-all-marks)
+* How to [test a Zip package](Test-a-zip-package)
 * [Known issues on previous and latest versions of Chrome](Known-issues-on-various-versions-of-Chrome)
 * [Donation list | 捐赠列表](Donation-List)
