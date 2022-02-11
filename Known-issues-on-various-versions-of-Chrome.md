@@ -28,11 +28,11 @@ Here're some issues still existing on the master branch, which are mostly caused
 * Currently, both [Chrome](https://bugs.chromium.org/p/chromium/issues/detail?id=968651) ~~and [Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1561546)~~ won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
   so Vimium C can not respond on such system settings changes at once, and has to recheck them every minute.
 * *When ver 92, 93 and 94*, Chrome on Linux (but not Chromium itself) passes wrong `KeyboardEvent` info to pages and extensions,
-  if the keyboard layout is not QWERTY-English. This makes Vimium C runs unexpected commands and can not be fixed.
+  if the keyboard layout is not QWERTY-English. This triggers unexpected Vimium C commands and can not be fixed.
 
 ### On macOS
 
-- https://bugs.chromium.org/p/chromium/issues/detail?id=1282945 : wrong keys with Chinese IME, [#526](https://github.com/gdh1995/vimium-c/issues/526))
+- ~~https://bugs.chromium.org/p/chromium/issues/detail?id=1282945 : wrong keys with Chinese IME, [#526](https://github.com/gdh1995/vimium-c/issues/526))~~ (in doubt)
 - https://bugs.chromium.org/p/chromium/issues/detail?id=1275011 : wrong keys with Chinese IME (English mode)
 
 ### For Manifest V3
