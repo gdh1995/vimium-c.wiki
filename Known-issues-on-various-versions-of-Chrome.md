@@ -10,7 +10,7 @@ Here're some issues still existing on the master branch, which are mostly caused
   so LinkHints' touch option won't take effect.
 * *Before ver 49*, Chrome has bugs in `Window.postMessage` if the flag `#enable-site-per-process` is on,
   which breaks `Vomnibar`. Then `Vomnibar` would only work well on Vimium C Options pages.
-* If a http/file/... Vomnibar page is preferred, then there're some cases where it breaks,
+* If an http/file/... Vomnibar page is preferred, then there're some cases where it breaks,
   such as on some websites with very strict Content Security Policies (CSP),
   so users may need to wait about 1 second to let Vimium C retry the inner page.<br/>
   *Before ver 50*, such vomnibar webpages won't work because Chrome lacks some features,
@@ -24,7 +24,7 @@ Here're some issues still existing on the master branch, which are mostly caused
 * *When ver 69*, Chrome disables `requestAnimationFrame` on some sandboxed pages, so Vimium C can not scroll them smoothly.
 * *Before ver 72*, Chrome doesn't provide any method to detect how many navigation historys a page has,
   so "a large number" + "key for `goBack` / `goForward`" may fail silently.
-* *When ver 83 (also 80 and 81 if `#cross-origin-isolation`)*, Chrome breaks Vomnibar on pages with a HTTP header of `Cross-Origin-Resource-Policy: cross-origin`.
+* *When ver 83 (also 80 and 81 if `#cross-origin-isolation`)*, Chrome breaks Vomnibar on pages under an HTTP header of `Cross-Origin-Resource-Policy: cross-origin`.
 * Currently, both [Chrome](https://bugs.chromium.org/p/chromium/issues/detail?id=968651) ~~and [Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1561546)~~ won't trigger event listeners on dark mode or reduced motion changing on a extension's background,
   so Vimium C can not respond on such system settings changes at once, and has to recheck them every minute.
 * *When ver 92, 93 and 94*, Chrome on Linux (but not Chromium itself) passes wrong `KeyboardEvent` info to pages and extensions,
