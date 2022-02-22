@@ -11,6 +11,14 @@ Please notice that these will affect the startup time of `LinkHints`.
 So you may need to trigger `LinkHints` with
   [different options on different websites](Map-a-key-to-different-commands-on-different-websites).
 
+For example, this can hide elements with `[role=heading]`on Google search result pages:
+```
+env g host=":https://www.google.com/search?"
+run f <v-f> expect="g:<v-gf>"
+map <v-f> LinkHints.activate
+map <v-gf> LinkHints.activate exclude="[role=heading]"
+```
+
 ### 中文版
 
 <a name="zh"></a>
