@@ -6,6 +6,14 @@ as soon as the extension declares that itself has Vimium C supports.
 So here's a tutorial about how to create such an extension
 (e.g. the official [PDF Viewer](https://chrome.google.com/webstore/detail/pdf-viewer/oemmndcbldboiebfnladdacbdfmadadm)).
 
+## Necessary conditions
+
+This trick only works when a target extension has a format of `Manifest V2`, but not `Manifest V3`,
+unless https://bugs.chromium.org/p/chromium/issues/detail?id=1282890 gets fixed.
+
+Related document of `Manifest V3`:
+    https://developer.chrome.com/docs/extensions/mv3/intro/mv3-migration/#content-security-policy .
+
 ## Prepare sources
 1. Install Vimium C and PDF Viewer on your browser
 2. Go to Chrome's `User Data` folder,
@@ -17,9 +25,14 @@ So here's a tutorial about how to create such an extension
 1. search the folder for `.html` and `.html` files (e.g. `content/web/viewer.html`)
 2. and open them using a good text editor / IDE (like Notepad++ and Visual Studio Code)
 3. find "`</head>`", and if the text doesn't exist, find "`</body>`" or even "`</html>`"
-4. insert a line of `<script type="text/javascript" src="chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/lib/injector.js"></script>` before the found position
-  * if Vimium C has a different ID (the options page is not chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/pages/options.html)
-  * you will need to modify the URL above and replace the URL's [origin](https://developer.mozilla.org/en-US/docs/Web/API/HTMLHyperlinkElementUtils/origin) part.
+4. insert a line of
+  `<script type="text/javascript" src="chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/lib/injector.js"></script>`
+  before the found position
+  * if Vimium C has a different ID (the options page is not
+      chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/pages/options.html)
+    * for example, the ID of Vimium C on Microsoft Edge Add-Ons is `aibcglbfblnogfjhbcmmpobjhnomhcdo`
+  * you will need to modify the URL above and replace the URL's
+    [origin](https://developer.mozilla.org/en-US/docs/Web/API/HTMLHyperlinkElementUtils/origin) part.
 5. repeat the step above on all HTML files, and save all changes
 
 ## Modify extension properties (only required on Chrome)
@@ -28,7 +41,9 @@ So here's a tutorial about how to create such an extension
   and insert "` chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/`" (note the beginning space character)
   between "`script-src ...`" and the next "`;`"
 3. if there's no such a line containing "`content_security_policy`",
-  then just insert a line of `"content_security_policy": "script-src 'self' chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/; object-src 'self'",` after the first "`{`" character
+  then just insert a line of
+  `"content_security_policy": "script-src 'self' chrome-extension://hfjbmagddngcpeloejdejnfgbamkjaeg/; object-src 'self'",`
+  after the first "`{`" character
 4. the CSP rule above is required since Chrome 56, or external scripts wouldn't run on injected extensions
 5. delete a line looking like `"key": "...",` (to avoid ID conflicts with the original extension)
 6. save `manifest.json`
@@ -44,9 +59,22 @@ So here's a tutorial about how to create such an extension
 5. open pages of the new extension and now Vimium C should work perfectly.
 6. if the modified extension is PDF Viewer, then just open a PDF file and Vimium C will be able to mark most buttons
 
+## Useful switches of injection
+
+You may add some configuration as `[data-*]` attributes into `<script src="***/injector.js></script>`:
+1. `[data-block-focus]` means to grab back focus on a page loading
+  - if no such a attribute, Vimium C won't grab focus,
+    even though `Don't let pages steal the focus in loading` is enabled
+  - `[data-block-focus]` can be empty, `true`, or `false` (which means not to grab)
+2. `[data-vimium-hooks=false]` means to not hook `addEventListener`
+  - the hook to `addEventListener` might break some JS frameworks,
+    so a `false` will turn off the feature to keep original code work perfectly
+
 ## Notes for Firefox
 
-Firefox generates a different UUID for the same extension everytime you install it, making the URL of "injector.js" is uncertain. Therefore, Vimium C puts its UUID into the response for message "99" on Firefox since version 1.74.
+Firefox generates a different UUID for the same extension everytime you install it,
+  making the URL of "injector.js" is uncertain.
+Therefore, Vimium C puts its UUID into the response for message "99" on Firefox since version 1.74.
 
 ``` javascript
 browser.runtime.sendMessage('vimium-c@gdh1995.cn', { handler: 99 }).then(res => {
@@ -62,9 +90,14 @@ browser.runtime.sendMessage('vimium-c@gdh1995.cn', { handler: 99 }).then(res => 
 ```
 
 ## Some comments
-The key changes are: **`<script>` in HTML files**, **changing CSP** and removing `"key":` line in `manifest.json`, and add **wanted extension IDs into Vimium C's white list** for injection.
 
-Usually Vimium C works perfectly on extension environments, but if any bug or crash is found, please file an issue on https://github.com/gdh1995/vimium-c/issues . Thanks for your help.
+The key changes are:
+  **`<script>` in HTML files**,
+  **changing CSP** and removing `"key":` line in `manifest.json`,
+  and add **wanted extension IDs into Vimium C's white list** for injection.
+
+Usually Vimium C works perfectly on extension environments, but if any bug or crash is found,
+please file an issue on https://github.com/gdh1995/vimium-c/issues . Thanks for your help.
 
 For example, a modified `viewer.html` from PDF Viewer looks like:
 ![modified result of viewer.html](injection-modified-viewer.html.jpg)

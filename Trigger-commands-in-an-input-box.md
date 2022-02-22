@@ -2,23 +2,33 @@ If a user wants to keep Vimium C's commands usable even when an input box is foc
 
 ### Trigger commands of Vimium C
 
-* <a name="escape"></a><a name="blur"></a>
+#### `Escape` and `Ctrl+[`
+
+<a name="escape"></a><a name="blur"></a>
   press <kbd>Esc</kbd> or <kbd>Ctrl+[</kbd> to "blur" input boxes and then Vimium C will go back to normal mode and consume following keys
   * `<esc>` and `<c-[>` can be mapped. For example, `mapkey <c-]> <esc>` will make <kbd>Ctrl+]</kbd> (during Vimium C consumes it) work like <kbd>Esc</kbd>
   * there's a command named `switchFocus`, and you may use it to re-focus the most-recently-focused input box, when you have pressed <kbd>Esc</kbd>
-* <a name="function-keys"></a>
+
+#### `F1` to `F12`
+
+<a name="function-keys"></a>
   map some keys which contains <kbd>F1</kbd> ~ <kbd>F12</kbd>
   * Vimium C will keep such keys, whose main key is F1~F12, usable even in a default insert mode
     * of course not in the insert mode entered by the command `enterInsertMode`
   * For example, `map <s-f8> LinkHints.activate` makes <kbd>Shift+F8</kbd> always trigger LinkHints mode
   * But `map <f8>f LinkHints.activate` can not be triggered in a default insert mode, because the second key, `f`, is not in F1~F12
     * if press `<f8>` and then `f`, then `<f8>` will be consumed by Vimium C, and `f` will be passed through to a input box itself.
-* <a name="shortcut"></a><a name="shortcuts"></a><a name="global-shortcuts"></a>
+
+#### Global shortcuts
+
+<a name="shortcut"></a><a name="shortcuts"></a><a name="global-shortcuts"></a>
   configure global shortcuts on `chrome://extensions/shortcuts` or `about:addons` (Firefox)
   * command shortcuts configured here are always usable, unless some of browser's built-in shortcuts have higher priorities.
   * if the command you want is not in the list, you may setup "User Customized" 1 and 2, and add something like `shortcut userCustomized1 command="goBack"` into "Custom key mappings" on Vimium C Options page
   * if the 2 placeholders are not enough, there's an assistant extension named [Shortcut Forwarding Tool](https://chrome.google.com/webstore/detail/shortcut-forwarding-tool/clnalilglegcjmlgenoppklmfppddien) to let you setup more.
   * on Firefox, please visit `about:addons` manually, click the `settings` icon button and click `Manage Extension Shortcuts`
+
+#### `mapKey` in `InsertMode`
 * <a name="insert-mode"></a><a name="mapkey"></a>
   long keys ending with `:i` also work in a plain insert mode, since v1.84.1
   * for example, `map <c-j:i> editText run="auto,forward,line"` will move caret down by a line, only in insert mode
