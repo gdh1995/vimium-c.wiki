@@ -77,7 +77,7 @@ run <c-]:i> #key=Escape%2C27+de-de
 # simulate `ArrowDown` and `ArrowUp` by `Ctrl+J` and `Ctrl+K`
 env s element="select"
 env t element="textarea"
-run <c-j:i> #key=ArrowDown%2C40+de-de,#key=ArrowUp%2C38+de-de \
+run <c-j:i> #key=ArrowDown%2C40+de+-de,#key=ArrowUp%2C38+de+-de \
   expect="t:editText#run=auto%2ccount%2cline;s:scrollSelect"
 run <c-k:i> -<c-j:i>
 ```
