@@ -18,7 +18,7 @@ In some situation, the option seems to cause a much stronger constraint than use
 * open https://gdh1995.cn/vimium-c/keyboard-test.html
 * click Vimium C's extension icon (at the top-right corner) and click "disable once" to make Vimium C temporarily disabled on the page
 * enable "Prevent all keyboard events" if you want to test a non-printable (composed) key; otherwise disable the checkbox
-* then press <kbd>Alt+C</kbd> to see what it will show.
+4. then press keys like <kbd>K</kbd> and <kbd>Alt+C</kbd> to see what it will show.
 
 #### Reference
 
