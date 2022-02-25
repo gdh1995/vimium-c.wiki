@@ -84,7 +84,8 @@ More examples can be seen in https://github.com/gdh1995/vimium-c/issues/114#issu
 <a name="trigger-esc"></a>Here's an example to simulate a pair of `Escape` keyboard events to trigger actions of a page itself and other extensions:
 ```
 mapKey <c-]> <v-esc_pair>
-map <v-esc_pair> runKey keys="+esc-esc"
+# v1.96.* has a bug, so `keys` need to be `"+esc+-esc"`, since v1.97 `keys="esc-esc"` should work
+map <v-esc_pair> runKey keys="+esc+-esc"
 map <v-esc> dispatchEvent type="keydown" code="Escape" key="Escape" keyCode=27
 ```
 
