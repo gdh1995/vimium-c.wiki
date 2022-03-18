@@ -1,7 +1,9 @@
 # Using Link Hints
 Link hints are used for activating links with keystrokes.
 
-(This page is forked from https://github.com/philc/vimium/wiki/Using-Link-Hints)
+If you want to add or remove some hints, you may try https://github.com/gdh1995/vimium-c/wiki/Add-or-remove-hints
+
+(Page content below is forked from https://github.com/philc/vimium/wiki/Using-Link-Hints)
 
 ## Alphabet Hints
 The default is a link-hint mode called *alphabet hints*.  When you type `f`,
