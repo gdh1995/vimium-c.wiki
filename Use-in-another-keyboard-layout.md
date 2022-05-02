@@ -18,7 +18,7 @@ Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few diff
 <a name="pre-mode-mapkey"></a>
 V1.80.1 also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>` will only make `Vomnibar` treat `f` as `<f2>`, while not in others modes. In this example `o` means Vomnibar, and you can also use `i` (Insert Mode), `l` (LinkHints), `f` (FindMode), `v` (VisualMode) and `m` (Marks).
 
-Since v1.98.0, `mapKey <xxx:v> <v-yyy>` (as well as `:f` and `:o` ) will trigger commands mapped to `<v-yyy>`.
+Since v1.98.0, `mapKey <xxx:v> <v-yyy>` (as well as `:f` and `:o` ) will trigger commands mapped to `<v-yyy>`, thought some in-page commands may not work when Vomnibar is focused. And there're some new modes: `n` (normal mode - neither special modes, nor prefix keys of mappings), `e` (there have been some prefix keys, like `g` in `gf`).
 
 ### Tips
 
