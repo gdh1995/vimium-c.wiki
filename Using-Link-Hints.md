@@ -27,11 +27,11 @@ alphabet hints you need to wait to see what label is chosen for a link).
 Some tips for filtered hints:
 
 - There is always an *active hint*, its digits are all shaded.  Hitting
-  `<Enter>` at any point activates the active hint.
+  `<enter>` at any point activates the active hint.
 
-- You can use `<Tab>` to change the active hint.  For example, if the active
+- You can use `<tab>` to change the active hint.  For example, if the active
   hint is labelled `1` and the link you want is labelled `2`, then
-  `<Tab><Enter>` will activate it.
+  `<tab><enter>` will activate it.
 
 - Vimium scores links, and tries to select the best-matching link as the active
   hint.  Hints get a higher score if the text you type matches the start of the
@@ -39,12 +39,12 @@ Some tips for filtered hints:
   characters at the start of the link's text, then Vimium very quickly selects the
   link you're after.
 
-- There is a setting on the options page which requires you to hit `<Enter>` to
+- There is a setting on the options page which requires you to hit `<enter>` to
   activate a link by typing its link text.  This avoids the (common) problem of
   unintentionally executing Vimium commands after the link has been activated.
 
 ## Hidden Hint Markers
 
-Sometimes, one hint marker obscures another.  Use `<Space>` to rotate the stacking order.
+Sometimes, one hint marker obscures another.  Use `<space>` to rotate the stacking order.
 
-If you use filtered hints, you'll have to add a modifier (e.g. `<c-Space>`).
+If you use filtered hints, you'll have to add a modifier (e.g. `<c-space>`).
