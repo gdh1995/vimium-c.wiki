@@ -8,7 +8,8 @@ Firstly, Vimium C supports **a feature of "`mapKey`", which has quite a few diff
   * if `Shift` key is being pressed (and no other modifier keys), the whole key will be translated into "`A`"
   * if only `Ctrl` and `Shift` keys are being pressed, the translation result will be "`<c-s-a>`"
 
-**For beginners: Please remember that `mapKey` only takes effects inside Vimium C**.
+**For beginners: Please remember that `mapKey` only takes effects inside Vimium C.**
+
 **Before v1.80.1, This directive takes effects in normal mode** (a mode when no mapped key is pressed and all commands have finished), 
 **`LinkHints` mode** and **visual mode** (entered from the command "`enterVisualMode`").
 
