@@ -1,6 +1,8 @@
 Welcome to the wiki of Vimium C!
 
-Most commands are just like Vimium's (https://github.com/philc/vimium/wiki).
+Most commands are just like Vimium's:
+* the default key mappings are mostly the same as those in https://github.com/philc/vimium#keyboard-bindings
+* and here're some details and tricks: https://github.com/philc/vimium/wiki
 
 Common questions:
 * How to [write my own key mappings](https://github.com/philc/vimium/#custom-key-mappings)
