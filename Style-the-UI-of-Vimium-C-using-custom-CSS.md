@@ -48,15 +48,12 @@ In addition, you may need to select the class `D` for some elements (note: not t
 
 If you have activated `Force Dark Mode for Web Contents` in `chrome://flags`, the color of hint characters will be forced to be `white`, but its background won't. This will make hint markers very hard to read.
 
-I haven't found a way to change the white color, while fortunately there's a working-around: change the background color instead. And you may try:
+On a new version of Chrome, you may try adding the below code to `Custom CSS for Vimium C UI` on Vimium C Options:
 ``` css
-.LH, .D>.LH { background: green; }
-.LH { border: /*!DPI*/ 1px solid lightgreen; }
-/* #omni */
-.s { background-color: #d8e3f3; }
+.LH, .D>.LH { background: linear-gradient(hsl(56deg 100% 30%),hsl(42deg 100% 25%)); color: #f1f1f1; }
 ```
 
-This idea is from Koolstr ([#111 (comment)](https://github.com/gdh1995/vimium-c/issues/111#issuecomment-583569154)).
+and add `dark` to `styles` in `Vomnibar settings`, so that it looks like `"style": "mono-url dark"`.
 
 ## Vomnibar size
 
