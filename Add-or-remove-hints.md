@@ -19,6 +19,17 @@ map <v-f> LinkHints.activate
 map <v-gf> LinkHints.activate exclude="[role=heading]"
 ```
 
+Since v1.98.1, `LinkHints` supports `clickableOnHost: string` and `excludeOnHost`:
+* `clickableOnHost` should be a list of `host-css_selector-rule`s joined by `;` character
+* a `host-css_selector-rule` includes `host-regexp` and `css-selector`, joined by `##` (somehow like syntax in μBlock Origin)
+* a `host-regexp` is a valid RegExp to match some website domains
+* a `css-selector` can be a simple selector or a list of simple selectors joined by `,`
+
+For example, Vimium C has a built-in `excludeOnHost` list to make LinkHints look better on search result pages:
+```
+\bgoogle##.g;\bbing\.com##.b_algo;\bbaidu\.##.c-container;\bmail.ru\b##.SnippetResultInfo-favicon
+```
+
 ### 中文版
 
 <a name="zh"></a>
