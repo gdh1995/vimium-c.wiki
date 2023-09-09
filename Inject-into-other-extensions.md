@@ -76,17 +76,55 @@ Firefox generates a different UUID for the same extension everytime you install 
   making the URL of "injector.js" is uncertain.
 Therefore, Vimium C puts its UUID into the response for message "99" on Firefox since version 1.74.
 
-``` javascript
-browser.runtime.sendMessage('vimium-c@gdh1995.cn', { handler: 99 }).then(res => {
-  const { host } = res;
-  console.log(host); // for example, log "d1ba02e9-ec90-46dc-8623-69e15961cc86"
-  // localStorage.vimiumHost = host; // may cache it for further usages
-  const injector = `moz-extension://${host}/lib/injector.js`;
-  const script = document.createElement('script');
-  script.src = injector;
-  document.head.appendChild(script);
-});
+Users may try this script by saving it into a file like `<extension-root>/injector.js` and add its link into HTML:
 
+``` javascript
+"use strict";
+(async () => {
+  const browser_ = globalThis.browser && browser.runtime ? browser : chrome
+  const loadJS = (host) => {
+    const injector = location.protocol + `//${host}/lib/injector.js`;
+    const script = document.createElement('script');
+    script.src = injector;
+    return document.head.appendChild(script);
+  };
+  const queryVimiumC = () => {
+    return browser_.runtime.sendMessage('vimium-c@gdh1995.cn', { handler: 99 })
+  };
+  const knownHost = localStorage.vimiumCHost;
+  if (knownHost) {
+    const element = loadJS(knownHost)
+    try {
+      await new Promise((resolve, reject) => {
+        element.onload = () => { resolve(); element.remove() }
+        element.onerror = () => { reject(); element.remove() }
+      })
+      return
+    } catch { }
+    // maybe UUID changed
+  }
+  queryVimiumC().catch((err) => {
+    if ((err + "").includes("Receiving end does not exist")) {
+      return new Promise(resolve => {
+        setTimeout(() => {
+          resolve(queryVimiumC().catch((err2) => {
+            console.log("can not load vimium c: 2nd:", err2)
+          }))
+        }, 100)
+      })
+    } else {
+      console.log("can not load vimium c:", err)
+    }
+  }).then((res) => {
+    if (!res) {
+      return;
+    }
+    const { host } = res;
+    console.log("vimium c host:", host); // for example, log "d1ba02e9-ec90-46dc-8623-69e15961cc86"
+    localStorage.vimiumCHost = host; // cache it for further usages
+    loadJS(host);
+  });
+})();
 ```
 
 ## Some comments
