@@ -59,6 +59,14 @@ Related document of `Manifest V3`:
 5. open pages of the new extension and now Vimium C should work perfectly.
 6. if the modified extension is PDF Viewer, then just open a PDF file and Vimium C will be able to mark most buttons
 
+### Make loaded temporary web-extension persistent on Firefox
+
+Firefox will auto drop temporary extensions on a new start, and it's very annoying.
+
+Here's a way to make Firefox stop this behavior:
+1. you must use a dev/nightly version of Firefox, but not the stable ones
+2. go to `about:config` and ensure `xpinstall.signatures.required` is `false`
+
 ## Useful switches of injection
 
 You may add some configuration as `[data-*]` attributes into `<script src="***/injector.js></script>`:
