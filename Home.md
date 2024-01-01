@@ -1,11 +1,11 @@
 Welcome to the wiki of Vimium C!
 
 Most commands are just like Vimium's:
-* the default key mappings are mostly the same as those in https://github.com/philc/vimium#keyboard-bindings
+* default key bindings: https://github.com/gdh1995/vimium-c#keyboard-bindings
 * and here're some details and tricks: https://github.com/philc/vimium/wiki
 
 Common questions:
-* How to [write my own key mappings](https://github.com/philc/vimium/#custom-key-mappings)
+* How to [write my own key mappings](https://github.com/gdh1995/vimium-c#custom-key-mappings)
 * How to [add or remove link hints](Add-or-remove-hints) / 怎么 [添加或消除一些提示标志](Add-or-remove-hints#zh)
 * How to [use another extension as Chrome's new tab](Use-another-extension-as-the-New-Tab)
 * How to [use keyboard shortcuts if my system language is not English](Use-in-another-keyboard-layout) or map key A to key B by some conditions
