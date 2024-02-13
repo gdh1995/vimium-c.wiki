@@ -23,6 +23,7 @@ Advanced usages:
 * How to [map a key to run a sequence (tree) of commands](Auto-run-a-tree-of-commands)
 * How to [substitute URLs and text during executing commands](Substitute-URLs-and-text-during-commands)
 * How to [inject Vimium C into other extensions](Inject-into-other-extensions)
+* How to [send dynamic messages to other extensions](Send-dynamic-messages-to-other-extensions)
 * How to [disable and re-enable it using a same hotkey](Enable-or-Disable-all-frames-by-a-shortcut)
 * How to [... on Vomnibar](How-to-...-on-Vomnibar)
 * Tricks in [`vimium://***` URLs](Vimium-inner-URLs)
