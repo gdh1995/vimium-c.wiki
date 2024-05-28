@@ -22,6 +22,18 @@ V1.80.1 also adds a feature of per-mode mapping. For example, `mapkey <f:o> <f2>
 
 Since v1.98.0, `mapKey <xxx:v> <v-yyy>` (as well as `:f` and `:o` ) will trigger commands mapped to `<v-yyy>`, thought some in-page commands may not work when Vomnibar is focused. And there're some new modes: `n` (normal mode - neither special modes, nor prefix keys of mappings), `e` (there have been some prefix keys, like `g` in `gf`).
 
+```
+i - insert mode
+l - link hints
+f - find mode
+v - visual mode
+m - marks
+o - omnibar
+n - normal mode and no prefix keys
+e - normal mode and a prefix key has been pressed
+s - on `vimium://show` only
+```
+
 ### Tips
 
 There're some other usages and tips of "mapKey":
